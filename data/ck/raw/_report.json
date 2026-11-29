@@ -6,20 +6,20 @@
    "last": "2026-11-29",
    "ok": true,
    "rows": 32,
-   "secs": 0.7
+   "secs": 0.1
   },
   "basis": {
    "first": "2020-08-01",
    "last": "2026-11-27",
    "ok": true,
    "rows": 2305,
-   "secs": 5.6
+   "secs": 6.5
   },
   "bitfinex": {
    "complete": {
     "btcusd_long": "2026-11-29",
     "ethbtc_long": "2026-11-29",
-    "fusd_rate": "2026-11-28",
+    "fusd_rate": "2026-11-29",
     "fusd_used": "2026-11-29",
     "fust_rate": "2026-11-29",
     "fust_used": "2026-11-29"
@@ -28,7 +28,7 @@
    "last": "2026-11-29",
    "ok": true,
    "rows": 2159,
-   "secs": 24.5,
+   "secs": 24.3,
    "stats_pages": 4
   },
   "cftc": {
@@ -36,28 +36,28 @@
    "last": "2026-11-17",
    "ok": true,
    "rows": 450,
-   "secs": 1.0
+   "secs": 0.8
   },
   "coinbase": {
    "first": 1609459200,
-   "last": 1795921200,
+   "last": 1795924800,
    "ok": true,
-   "rows": 51783,
-   "secs": 0.6
+   "rows": 51784,
+   "secs": 0.5
   },
   "deribit": {
    "first": "2026-10-29",
    "last": "2026-11-29",
    "ok": true,
    "rows": 32,
-   "secs": 1.0
+   "secs": 0.8
   },
   "fred": {
    "first": "2019-01-02",
    "last": "2026-11-27",
    "ok": true,
    "rows": 1980,
-   "secs": 3.2
+   "secs": 4.4
   },
   "funding": {
    "binance_est": {
@@ -70,14 +70,14 @@
    "last": "2026-11-28",
    "ok": true,
    "rows": 2524,
-   "secs": 3.0
+   "secs": 3.4
   },
   "mstr": {
    "first": "1998-07-01",
    "last": "2026-11-29",
    "ok": true,
    "rows": 373,
-   "secs": 0.4
+   "secs": 0.2
   },
   "okx_lending": {
    "first": "2024-07-18",
@@ -91,15 +91,15 @@
    "last": "2026-11-29",
    "ok": true,
    "rows": 3288,
-   "secs": 3.2
+   "secs": 3.4
   },
   "usdc_usdt": {
    "first": "2018-12-15",
    "last": "2026-11-28",
    "ok": true,
    "rows": 2739,
-   "secs": 1.8
+   "secs": 1.1
   }
  },
- "run_at": "2026-11-29T03:01:37Z"
+ "run_at": "2026-11-29T04:01:35Z"
 }
