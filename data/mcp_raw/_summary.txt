@@ -61,7 +61,8 @@
       "symbol": "LTC",
       "asset": "ltc",
       "date": "2026-11-27",
-      "netFlowUsdM": -0.2
+      "lastReportedDate": "2026-11-25",
+      "netFlowUsdM": null
     },
     {
       "symbol": "BNB",
@@ -100,6 +101,6 @@
       "netFlowUsdM": 0
     }
   ],
-  "totalUsdM": -455.2,
-  "updatedAt": "2026-11-30T11:01:58.822Z"
+  "totalUsdM": -454.9,
+  "updatedAt": "2026-11-30T12:01:57.529Z"
 }
