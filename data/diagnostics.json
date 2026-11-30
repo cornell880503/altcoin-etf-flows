@@ -10,29 +10,7 @@
    "skipped": "per-fund window from the API this run (data/flows_api/_funds_report.json)"
   },
   "SOL": {
-   "CF-Cache-Status": "HIT",
-   "Content-Type": "text/html; charset=utf-8",
-   "Last-Modified": "Mon, 30 Nov 2026 17:02:23 GMT",
-   "Server": "cloudflare",
-   "X-Nextjs-Cache": "STALE",
-   "bytes": 729045,
-   "dated_arrays": [
-    "days"
-   ],
-   "historical_mentions": 0,
-   "partial": [
-    "2026-11-27"
-   ],
-   "sessions": 30,
-   "status": 200,
-   "total_mismatch": [],
-   "unknown_tickers": [],
-   "url": "https://cryptoetf.today/en/solana-etf-flows",
-   "used": "cols+daily",
-   "window": [
-    "2026-10-16",
-    "2026-11-27"
-   ]
+   "skipped": "per-fund window from the API this run (data/flows_api/_funds_report.json)"
   },
   "XRP": {
    "skipped": "per-fund window from the API this run (data/flows_api/_funds_report.json)"
