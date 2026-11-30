@@ -11,7 +11,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1796043720"
+    "X-RateLimit-Reset": "1796046180"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -26,7 +26,7 @@
    "window_days": 30
   },
   "ETH": {
-   "changed": true,
+   "changed": false,
    "days": 20,
    "gap": false,
    "ok": true,
@@ -36,7 +36,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1796043720"
+    "X-RateLimit-Reset": "1796046180"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -51,7 +51,7 @@
    "window_days": 30
   },
   "HYPE": {
-   "changed": true,
+   "changed": false,
    "days": 20,
    "gap": false,
    "ok": true,
@@ -61,11 +61,11 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "55",
-    "X-RateLimit-Reset": "1796043720"
+    "X-RateLimit-Reset": "1796046180"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 57,
+    "compared": 58,
     "differ": 0,
     "examples": []
    },
@@ -76,7 +76,7 @@
    "window_days": 30
   },
   "SOL": {
-   "changed": true,
+   "changed": false,
    "days": 20,
    "gap": false,
    "ok": true,
@@ -87,7 +87,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "57",
-    "X-RateLimit-Reset": "1796043720"
+    "X-RateLimit-Reset": "1796046180"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -112,13 +112,26 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "56",
-    "X-RateLimit-Reset": "1796043720"
+    "X-RateLimit-Reset": "1796046180"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 95,
-    "differ": 0,
-    "examples": []
+    "compared": 97,
+    "differ": 2,
+    "examples": [
+     [
+      "2026-11-25",
+      "franklin",
+      4.1,
+      4.4
+     ],
+     [
+      "2026-11-27",
+      "bitwise",
+      5.4,
+      5.7
+     ]
+    ]
    },
    "window": [
     "2026-11-02",
@@ -127,5 +140,5 @@
    "window_days": 30
   }
  },
- "run_at": "2026-11-30T13:01:52Z"
+ "run_at": "2026-11-30T13:42:18Z"
 }
