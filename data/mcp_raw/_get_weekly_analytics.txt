@@ -5,7 +5,7 @@
     {
       "symbol": "BTC",
       "asset": "bitcoin",
-      "netFlowUsdM": -855.6,
+      "netFlowUsdM": -855.5,
       "tradingDays": 4,
       "avgDailyUsdM": -213.9,
       "positiveDays": 0,
@@ -32,10 +32,10 @@
     {
       "symbol": "XRP",
       "asset": "xrp",
-      "netFlowUsdM": 10.1,
+      "netFlowUsdM": 12.5,
       "tradingDays": 4,
-      "avgDailyUsdM": 2.5,
-      "positiveDays": 2,
+      "avgDailyUsdM": 3.1,
+      "positiveDays": 3,
       "negativeDays": 0
     },
     {
@@ -51,7 +51,7 @@
       "symbol": "DOGE",
       "asset": "doge",
       "netFlowUsdM": 0,
-      "tradingDays": 3,
+      "tradingDays": 4,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -105,7 +105,7 @@
       "symbol": "DOT",
       "asset": "dot",
       "netFlowUsdM": 0,
-      "tradingDays": 3,
+      "tradingDays": 4,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -114,7 +114,7 @@
       "symbol": "SUI",
       "asset": "sui",
       "netFlowUsdM": 0,
-      "tradingDays": 3,
+      "tradingDays": 4,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0

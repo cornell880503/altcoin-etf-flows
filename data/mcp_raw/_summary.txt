@@ -25,7 +25,7 @@
       "symbol": "XRP",
       "asset": "xrp",
       "date": "2026-11-30",
-      "netFlowUsdM": 0
+      "netFlowUsdM": 2.4
     },
     {
       "symbol": "HYP",
@@ -37,8 +37,7 @@
       "symbol": "DOGE",
       "asset": "doge",
       "date": "2026-11-30",
-      "lastReportedDate": "2026-11-27",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0
     },
     {
       "symbol": "LINK",
@@ -77,15 +76,13 @@
       "symbol": "DOT",
       "asset": "dot",
       "date": "2026-11-30",
-      "lastReportedDate": "2026-11-27",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0
     },
     {
       "symbol": "SUI",
       "asset": "sui",
       "date": "2026-11-30",
-      "lastReportedDate": "2026-11-27",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0
     },
     {
       "symbol": "NEAR",
@@ -108,6 +105,6 @@
       "netFlowUsdM": null
     }
   ],
-  "totalUsdM": -27.8,
-  "updatedAt": "2026-12-01T03:01:52.620Z"
+  "totalUsdM": -25.4,
+  "updatedAt": "2026-12-01T04:01:53.636Z"
 }
