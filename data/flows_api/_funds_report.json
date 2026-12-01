@@ -9,7 +9,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1796122920"
+    "X-RateLimit-Reset": "1796126520"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -31,8 +31,8 @@
    "partial": [],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1796122980"
+    "X-RateLimit-Remaining": "58",
+    "X-RateLimit-Reset": "1796126520"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -56,8 +56,8 @@
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "56",
-    "X-RateLimit-Reset": "1796122980"
+    "X-RateLimit-Remaining": "55",
+    "X-RateLimit-Reset": "1796126520"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -72,7 +72,7 @@
    "window_days": 30
   },
   "SOL": {
-   "changed": false,
+   "changed": true,
    "days": 20,
    "gap": false,
    "ok": true,
@@ -81,12 +81,12 @@
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1796122980"
+    "X-RateLimit-Remaining": "57",
+    "X-RateLimit-Reset": "1796126520"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 178,
+    "compared": 179,
     "differ": 0,
     "examples": []
    },
@@ -97,7 +97,7 @@
    "window_days": 30
   },
   "XRP": {
-   "changed": false,
+   "changed": true,
    "days": 21,
    "gap": false,
    "ok": true,
@@ -106,14 +106,21 @@
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "57",
-    "X-RateLimit-Reset": "1796122980"
+    "X-RateLimit-Remaining": "56",
+    "X-RateLimit-Reset": "1796126520"
    },
    "unknown_tickers": [],
    "vs_stored": {
     "compared": 102,
-    "differ": 0,
-    "examples": []
+    "differ": 1,
+    "examples": [
+     [
+      "2026-11-30",
+      "canary",
+      2.4,
+      2.3
+     ]
+    ]
    },
    "window": [
     "2026-11-02",
@@ -122,5 +129,5 @@
    "window_days": 30
   }
  },
- "run_at": "2026-12-01T11:01:59Z"
+ "run_at": "2026-12-01T12:01:51Z"
 }
