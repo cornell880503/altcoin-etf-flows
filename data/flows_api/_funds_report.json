@@ -9,7 +9,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1796248980"
+    "X-RateLimit-Reset": "1796252520"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -24,7 +24,27 @@
    "window_days": 30
   },
   "ETH": {
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "changed": true,
+   "days": 21,
+   "gap": false,
+   "ok": true,
+   "partial": [],
+   "rate_limit": {
+    "X-RateLimit-Limit": "60",
+    "X-RateLimit-Remaining": "58",
+    "X-RateLimit-Reset": "1796252520"
+   },
+   "unknown_tickers": [],
+   "vs_stored": {
+    "compared": 231,
+    "differ": 0,
+    "examples": []
+   },
+   "window": [
+    "2026-11-02",
+    "2026-12-01"
+   ],
+   "window_days": 30
   },
   "HYPE": {
    "changed": false,
@@ -36,8 +56,8 @@
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "56",
-    "X-RateLimit-Reset": "1796248980"
+    "X-RateLimit-Remaining": "59",
+    "X-RateLimit-Reset": "1796252580"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -61,8 +81,8 @@
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1796248980"
+    "X-RateLimit-Remaining": "57",
+    "X-RateLimit-Reset": "1796252520"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -86,8 +106,8 @@
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "57",
-    "X-RateLimit-Reset": "1796248980"
+    "X-RateLimit-Remaining": "56",
+    "X-RateLimit-Reset": "1796252520"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -102,5 +122,5 @@
    "window_days": 30
   }
  },
- "run_at": "2026-12-02T22:02:05Z"
+ "run_at": "2026-12-02T23:01:54Z"
 }
