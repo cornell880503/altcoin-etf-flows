@@ -6,10 +6,10 @@
    "errors": null,
    "filled_hours": 0,
    "first": "2024-06-03",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "pair": "AVAX-USD",
    "source": "coinbase",
-   "with_close": 7
+   "with_close": 8
   },
   "BNB": {
    "backfill": false,
@@ -17,10 +17,10 @@
    "errors": null,
    "filled_hours": 0,
    "first": "2024-06-03",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "pair": "BNB-USD",
    "source": "coinbase",
-   "with_close": 7
+   "with_close": 8
   },
   "BTC": {
    "backfill": false,
@@ -28,10 +28,10 @@
    "errors": null,
    "filled_hours": 0,
    "first": "2023-12-01",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "pair": "BTC-USD",
    "source": "coinbase",
-   "with_close": 7
+   "with_close": 8
   },
   "DOGE": {
    "backfill": false,
@@ -39,10 +39,10 @@
    "errors": null,
    "filled_hours": 0,
    "first": "2024-06-03",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "pair": "DOGE-USD",
    "source": "coinbase",
-   "with_close": 7
+   "with_close": 8
   },
   "DOT": {
    "backfill": false,
@@ -50,10 +50,10 @@
    "errors": null,
    "filled_hours": 0,
    "first": "2024-06-03",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "pair": "DOT-USD",
    "source": "coinbase",
-   "with_close": 7
+   "with_close": 8
   },
   "ETH": {
    "backfill": false,
@@ -61,10 +61,10 @@
    "errors": null,
    "filled_hours": 0,
    "first": "2023-12-01",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "pair": "ETH-USD",
    "source": "coinbase",
-   "with_close": 7
+   "with_close": 8
   },
   "HBAR": {
    "backfill": false,
@@ -72,10 +72,10 @@
    "errors": null,
    "filled_hours": 0,
    "first": "2024-06-03",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "pair": "HBAR-USD",
    "source": "coinbase",
-   "with_close": 7
+   "with_close": 8
   },
   "HYPE": {
    "backfill": false,
@@ -83,10 +83,10 @@
    "errors": null,
    "filled_hours": 0,
    "first": "2026-02-05",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "pair": "HYPE-USD",
    "source": "coinbase",
-   "with_close": 7
+   "with_close": 8
   },
   "LINK": {
    "backfill": false,
@@ -94,10 +94,10 @@
    "errors": null,
    "filled_hours": 0,
    "first": "2024-06-03",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "pair": "LINK-USD",
    "source": "coinbase",
-   "with_close": 7
+   "with_close": 8
   },
   "LTC": {
    "backfill": false,
@@ -105,10 +105,10 @@
    "errors": null,
    "filled_hours": 0,
    "first": "2024-06-03",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "pair": "LTC-USD",
    "source": "coinbase",
-   "with_close": 7
+   "with_close": 8
   },
   "NEAR": {
    "backfill": false,
@@ -116,10 +116,10 @@
    "errors": null,
    "filled_hours": 0,
    "first": "2024-06-03",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "pair": "NEAR-USD",
    "source": "coinbase",
-   "with_close": 7
+   "with_close": 8
   },
   "SOL": {
    "backfill": false,
@@ -127,10 +127,10 @@
    "errors": null,
    "filled_hours": 0,
    "first": "2024-06-03",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "pair": "SOL-USD",
    "source": "coinbase",
-   "with_close": 7
+   "with_close": 8
   },
   "SUI": {
    "backfill": false,
@@ -138,10 +138,10 @@
    "errors": null,
    "filled_hours": 0,
    "first": "2024-06-03",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "pair": "SUI-USD",
    "source": "coinbase",
-   "with_close": 7
+   "with_close": 8
   },
   "TRX": {
    "backfill": false,
@@ -149,12 +149,12 @@
    "errors": {
     "coinbase": "HTTPError: HTTP Error 404: Not Found"
    },
-   "filled_hours": 2,
+   "filled_hours": 3,
    "first": "2024-06-03",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "pair": "TRXUSDT",
    "source": "binance",
-   "with_close": 7
+   "with_close": 8
   },
   "XRP": {
    "backfill": false,
@@ -162,10 +162,10 @@
    "errors": null,
    "filled_hours": 0,
    "first": "2024-06-03",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "pair": "XRP-USD",
    "source": "coinbase",
-   "with_close": 7
+   "with_close": 8
   },
   "ZEC": {
    "backfill": false,
@@ -173,11 +173,11 @@
    "errors": null,
    "filled_hours": 0,
    "first": "2024-06-03",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "pair": "ZEC-USD",
    "source": "coinbase",
-   "with_close": 7
+   "with_close": 8
   }
  },
- "run_at": "2026-12-01T23:02:45Z"
+ "run_at": "2026-12-02T00:02:52Z"
 }
