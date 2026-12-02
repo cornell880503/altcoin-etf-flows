@@ -1,7 +1,7 @@
 {
  "assets": {
   "BTC": {
-   "changed": false,
+   "changed": true,
    "days": 21,
    "gap": false,
    "ok": true,
@@ -9,13 +9,20 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1796187720"
+    "X-RateLimit-Reset": "1796191320"
    },
    "unknown_tickers": [],
    "vs_stored": {
     "compared": 252,
-    "differ": 0,
-    "examples": []
+    "differ": 1,
+    "examples": [
+     [
+      "2026-12-01",
+      "blackrock",
+      0.0,
+      -398.4
+     ]
+    ]
    },
    "window": [
     "2026-11-02",
@@ -24,7 +31,7 @@
    "window_days": 30
   },
   "ETH": {
-   "changed": false,
+   "changed": true,
    "days": 21,
    "gap": false,
    "ok": true,
@@ -32,13 +39,20 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1796187720"
+    "X-RateLimit-Reset": "1796191320"
    },
    "unknown_tickers": [],
    "vs_stored": {
     "compared": 231,
-    "differ": 0,
-    "examples": []
+    "differ": 1,
+    "examples": [
+     [
+      "2026-12-01",
+      "blackrock",
+      0.0,
+      -19.8
+     ]
+    ]
    },
    "window": [
     "2026-11-02",
@@ -56,8 +70,8 @@
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "55",
-    "X-RateLimit-Reset": "1796187720"
+    "X-RateLimit-Remaining": "58",
+    "X-RateLimit-Reset": "1796191380"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -83,7 +97,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "57",
-    "X-RateLimit-Reset": "1796187720"
+    "X-RateLimit-Reset": "1796191320"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -107,8 +121,8 @@
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "56",
-    "X-RateLimit-Reset": "1796187720"
+    "X-RateLimit-Remaining": "59",
+    "X-RateLimit-Reset": "1796191380"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -123,5 +137,5 @@
    "window_days": 30
   }
  },
- "run_at": "2026-12-02T05:01:43Z"
+ "run_at": "2026-12-02T06:01:53Z"
 }
