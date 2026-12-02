@@ -44,15 +44,13 @@
       "symbol": "LINK",
       "asset": "link",
       "date": "2026-12-01",
-      "lastReportedDate": "2026-11-30",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0
     },
     {
       "symbol": "AVAX",
       "asset": "avax",
       "date": "2026-12-01",
-      "lastReportedDate": "2026-11-30",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0
     },
     {
       "symbol": "HBAR",
@@ -93,8 +91,7 @@
       "symbol": "NEAR",
       "asset": "near",
       "date": "2026-12-01",
-      "lastReportedDate": "2026-11-30",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0
     },
     {
       "symbol": "TRX",
@@ -112,5 +109,5 @@
     }
   ],
   "totalUsdM": 106.9,
-  "updatedAt": "2026-12-02T02:02:09.920Z"
+  "updatedAt": "2026-12-02T02:32:51.112Z"
 }
