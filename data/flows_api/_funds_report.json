@@ -1,23 +1,34 @@
 {
  "assets": {
   "BTC": {
-   "changed": false,
+   "changed": true,
    "days": 21,
    "gap": false,
    "ok": true,
-   "partial": [
-    "2026-12-02"
-   ],
+   "partial": [],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1796266920"
+    "X-RateLimit-Reset": "1796270520"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 241,
-    "differ": 0,
-    "examples": []
+    "compared": 252,
+    "differ": 2,
+    "examples": [
+     [
+      "2026-12-02",
+      "grayscaleBtc",
+      0.0,
+      -7.9
+     ],
+     [
+      "2026-12-02",
+      "fidelity",
+      0.0,
+      -16.9
+     ]
+    ]
    },
    "window": [
     "2026-11-03",
@@ -26,23 +37,34 @@
    "window_days": 30
   },
   "ETH": {
-   "changed": false,
+   "changed": true,
    "days": 21,
    "gap": false,
    "ok": true,
-   "partial": [
-    "2026-12-02"
-   ],
+   "partial": [],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1796266920"
+    "X-RateLimit-Reset": "1796270520"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 221,
-    "differ": 0,
-    "examples": []
+    "compared": 231,
+    "differ": 2,
+    "examples": [
+     [
+      "2026-12-02",
+      "grayscaleCrypto",
+      0.0,
+      -8.0
+     ],
+     [
+      "2026-12-02",
+      "morganStanleyEth",
+      0.0,
+      -0.1
+     ]
+    ]
    },
    "window": [
     "2026-11-03",
@@ -51,22 +73,21 @@
    "window_days": 30
   },
   "HYPE": {
-   "changed": false,
+   "changed": true,
    "days": 22,
    "gap": false,
    "ok": true,
    "partial": [
-    "2026-11-26",
-    "2026-12-02"
+    "2026-11-26"
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "55",
-    "X-RateLimit-Reset": "1796266920"
+    "X-RateLimit-Reset": "1796270520"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 62,
+    "compared": 64,
     "differ": 0,
     "examples": []
    },
@@ -77,7 +98,7 @@
    "window_days": 30
   },
   "SOL": {
-   "changed": false,
+   "changed": true,
    "days": 21,
    "gap": false,
    "ok": true,
@@ -88,13 +109,20 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "57",
-    "X-RateLimit-Reset": "1796266920"
+    "X-RateLimit-Reset": "1796270520"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 180,
-    "differ": 0,
-    "examples": []
+    "compared": 186,
+    "differ": 1,
+    "examples": [
+     [
+      "2026-12-02",
+      "morganStanley",
+      0.0,
+      -0.1
+     ]
+    ]
    },
    "window": [
     "2026-11-03",
@@ -103,7 +131,7 @@
    "window_days": 30
   },
   "XRP": {
-   "changed": false,
+   "changed": true,
    "days": 22,
    "gap": false,
    "ok": true,
@@ -114,11 +142,11 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "56",
-    "X-RateLimit-Reset": "1796266920"
+    "X-RateLimit-Reset": "1796270520"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 103,
+    "compared": 104,
     "differ": 0,
     "examples": []
    },
@@ -129,5 +157,5 @@
    "window_days": 30
   }
  },
- "run_at": "2026-12-03T03:01:40Z"
+ "run_at": "2026-12-03T04:01:48Z"
 }
