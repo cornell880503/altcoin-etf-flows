@@ -1,105 +1,114 @@
 {
   "today": "2026-12-04",
-  "referenceDate": "2026-12-02",
+  "referenceDate": "2026-12-03",
   "referenceIsToday": false,
   "assets": [
     {
       "symbol": "BTC",
       "asset": "bitcoin",
-      "date": "2026-12-02",
-      "netFlowUsdM": 190.2
+      "date": "2026-12-03",
+      "netFlowUsdM": 4.5
     },
     {
       "symbol": "ETH",
       "asset": "ethereum",
-      "date": "2026-12-02",
-      "netFlowUsdM": -8.3
+      "date": "2026-12-03",
+      "netFlowUsdM": -0.7
     },
     {
       "symbol": "SOL",
       "asset": "solana",
-      "date": "2026-12-02",
-      "netFlowUsdM": -0.1
+      "date": "2026-12-03",
+      "netFlowUsdM": 0
     },
     {
       "symbol": "XRP",
       "asset": "xrp",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "netFlowUsdM": 0
     },
     {
       "symbol": "HYP",
       "asset": "hyp",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "netFlowUsdM": 0
     },
     {
       "symbol": "DOGE",
       "asset": "doge",
-      "date": "2026-12-02",
-      "netFlowUsdM": 0
+      "date": "2026-12-03",
+      "lastReportedDate": "2026-12-02",
+      "netFlowUsdM": null
     },
     {
       "symbol": "LINK",
       "asset": "link",
-      "date": "2026-12-02",
-      "netFlowUsdM": 0
+      "date": "2026-12-03",
+      "lastReportedDate": "2026-12-02",
+      "netFlowUsdM": null
     },
     {
       "symbol": "AVAX",
       "asset": "avax",
-      "date": "2026-12-02",
-      "netFlowUsdM": 0
+      "date": "2026-12-03",
+      "lastReportedDate": "2026-12-02",
+      "netFlowUsdM": null
     },
     {
       "symbol": "HBAR",
       "asset": "hbar",
-      "date": "2026-12-02",
-      "netFlowUsdM": 0
+      "date": "2026-12-03",
+      "lastReportedDate": "2026-12-02",
+      "netFlowUsdM": null
     },
     {
       "symbol": "LTC",
       "asset": "ltc",
-      "date": "2026-12-02",
-      "netFlowUsdM": 0
+      "date": "2026-12-03",
+      "lastReportedDate": "2026-12-02",
+      "netFlowUsdM": null
     },
     {
       "symbol": "BNB",
       "asset": "bnb",
-      "date": "2026-12-02",
-      "netFlowUsdM": 0
+      "date": "2026-12-03",
+      "lastReportedDate": "2026-12-02",
+      "netFlowUsdM": null
     },
     {
       "symbol": "DOT",
       "asset": "dot",
-      "date": "2026-12-02",
-      "netFlowUsdM": 0
+      "date": "2026-12-03",
+      "lastReportedDate": "2026-12-02",
+      "netFlowUsdM": null
     },
     {
       "symbol": "SUI",
       "asset": "sui",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "netFlowUsdM": 0
     },
     {
       "symbol": "NEAR",
       "asset": "near",
-      "date": "2026-12-02",
-      "netFlowUsdM": 24.5
+      "date": "2026-12-03",
+      "netFlowUsdM": -0.7
     },
     {
       "symbol": "TRX",
       "asset": "trx",
-      "date": "2026-12-02",
-      "netFlowUsdM": 0
+      "date": "2026-12-03",
+      "lastReportedDate": "2026-12-02",
+      "netFlowUsdM": null
     },
     {
       "symbol": "ZEC",
       "asset": "zec",
-      "date": "2026-12-02",
-      "netFlowUsdM": 9
+      "date": "2026-12-03",
+      "lastReportedDate": "2026-12-02",
+      "netFlowUsdM": null
     }
   ],
-  "totalUsdM": 215.4,
-  "updatedAt": "2026-12-04T01:02:13.213Z"
+  "totalUsdM": 3.1,
+  "updatedAt": "2026-12-04T02:02:14.829Z"
 }
