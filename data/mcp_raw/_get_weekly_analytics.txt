@@ -1,57 +1,57 @@
 {
-  "from": "2026-11-27",
-  "to": "2026-12-03",
+  "from": "2026-11-28",
+  "to": "2026-12-04",
   "assets": [
     {
       "symbol": "BTC",
       "asset": "bitcoin",
-      "netFlowUsdM": -936.7,
+      "netFlowUsdM": -547.7,
       "tradingDays": 4,
-      "avgDailyUsdM": -234.2,
+      "avgDailyUsdM": -136.9,
       "positiveDays": 1,
-      "negativeDays": 3
+      "negativeDays": 2
     },
     {
       "symbol": "ETH",
       "asset": "ethereum",
-      "netFlowUsdM": -208.9,
+      "netFlowUsdM": -139.5,
       "tradingDays": 4,
-      "avgDailyUsdM": -52.2,
+      "avgDailyUsdM": -34.9,
       "positiveDays": 0,
-      "negativeDays": 4
+      "negativeDays": 3
     },
     {
       "symbol": "SOL",
       "asset": "solana",
-      "netFlowUsdM": -6.4,
+      "netFlowUsdM": -5.5,
       "tradingDays": 4,
-      "avgDailyUsdM": -1.6,
+      "avgDailyUsdM": -1.4,
       "positiveDays": 1,
-      "negativeDays": 3
+      "negativeDays": 2
     },
     {
       "symbol": "XRP",
       "asset": "xrp",
-      "netFlowUsdM": 8,
+      "netFlowUsdM": 2.3,
       "tradingDays": 4,
-      "avgDailyUsdM": 2,
-      "positiveDays": 2,
+      "avgDailyUsdM": 0.6,
+      "positiveDays": 1,
       "negativeDays": 0
     },
     {
       "symbol": "HYP",
       "asset": "hyp",
-      "netFlowUsdM": 1.1,
+      "netFlowUsdM": 2.2,
       "tradingDays": 4,
-      "avgDailyUsdM": 0.3,
+      "avgDailyUsdM": 0.5,
       "positiveDays": 1,
-      "negativeDays": 1
+      "negativeDays": 0
     },
     {
       "symbol": "DOGE",
       "asset": "doge",
       "netFlowUsdM": 0,
-      "tradingDays": 4,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -60,7 +60,7 @@
       "symbol": "LINK",
       "asset": "link",
       "netFlowUsdM": 0,
-      "tradingDays": 4,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -69,7 +69,7 @@
       "symbol": "AVAX",
       "asset": "avax",
       "netFlowUsdM": 0,
-      "tradingDays": 4,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -78,25 +78,25 @@
       "symbol": "HBAR",
       "asset": "hbar",
       "netFlowUsdM": -1,
-      "tradingDays": 4,
-      "avgDailyUsdM": -0.2,
+      "tradingDays": 3,
+      "avgDailyUsdM": -0.3,
       "positiveDays": 0,
       "negativeDays": 2
     },
     {
       "symbol": "LTC",
       "asset": "ltc",
-      "netFlowUsdM": -0.2,
-      "tradingDays": 4,
-      "avgDailyUsdM": -0.1,
+      "netFlowUsdM": 0,
+      "tradingDays": 3,
+      "avgDailyUsdM": 0,
       "positiveDays": 0,
-      "negativeDays": 1
+      "negativeDays": 0
     },
     {
       "symbol": "BNB",
       "asset": "bnb",
       "netFlowUsdM": 0,
-      "tradingDays": 4,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -105,7 +105,7 @@
       "symbol": "DOT",
       "asset": "dot",
       "netFlowUsdM": 0,
-      "tradingDays": 4,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -114,7 +114,7 @@
       "symbol": "SUI",
       "asset": "sui",
       "netFlowUsdM": 0,
-      "tradingDays": 4,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -123,8 +123,8 @@
       "symbol": "NEAR",
       "asset": "near",
       "netFlowUsdM": 24.5,
-      "tradingDays": 4,
-      "avgDailyUsdM": 6.1,
+      "tradingDays": 3,
+      "avgDailyUsdM": 8.2,
       "positiveDays": 1,
       "negativeDays": 0
     },
@@ -132,7 +132,7 @@
       "symbol": "TRX",
       "asset": "trx",
       "netFlowUsdM": 0,
-      "tradingDays": 4,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -141,8 +141,8 @@
       "symbol": "ZEC",
       "asset": "zec",
       "netFlowUsdM": 12.9,
-      "tradingDays": 4,
-      "avgDailyUsdM": 3.2,
+      "tradingDays": 3,
+      "avgDailyUsdM": 4.3,
       "positiveDays": 3,
       "negativeDays": 0
     }
