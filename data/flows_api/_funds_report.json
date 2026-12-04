@@ -1,7 +1,7 @@
 {
  "assets": {
   "BTC": {
-   "changed": false,
+   "changed": true,
    "days": 21,
    "gap": false,
    "ok": true,
@@ -9,13 +9,20 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1796360520"
+    "X-RateLimit-Reset": "1796364120"
    },
    "unknown_tickers": [],
    "vs_stored": {
     "compared": 252,
-    "differ": 0,
-    "examples": []
+    "differ": 1,
+    "examples": [
+     [
+      "2026-12-03",
+      "blackrock",
+      0.0,
+      -420.4
+     ]
+    ]
    },
    "window": [
     "2026-11-04",
@@ -24,21 +31,28 @@
    "window_days": 30
   },
   "ETH": {
-   "changed": false,
+   "changed": true,
    "days": 21,
    "gap": false,
    "ok": true,
    "partial": [],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1796360520"
+    "X-RateLimit-Remaining": "59",
+    "X-RateLimit-Reset": "1796364180"
    },
    "unknown_tickers": [],
    "vs_stored": {
     "compared": 231,
-    "differ": 0,
-    "examples": []
+    "differ": 1,
+    "examples": [
+     [
+      "2026-12-03",
+      "blackrock",
+      0.0,
+      -101.2
+     ]
+    ]
    },
    "window": [
     "2026-11-04",
@@ -56,8 +70,8 @@
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1796360580"
+    "X-RateLimit-Remaining": "56",
+    "X-RateLimit-Reset": "1796364180"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -82,8 +96,8 @@
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "57",
-    "X-RateLimit-Reset": "1796360520"
+    "X-RateLimit-Remaining": "58",
+    "X-RateLimit-Reset": "1796364180"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -108,8 +122,8 @@
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1796360580"
+    "X-RateLimit-Remaining": "57",
+    "X-RateLimit-Reset": "1796364180"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -124,5 +138,5 @@
    "window_days": 30
   }
  },
- "run_at": "2026-12-04T05:01:54Z"
+ "run_at": "2026-12-04T06:01:57Z"
 }
