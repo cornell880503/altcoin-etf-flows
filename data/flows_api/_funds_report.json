@@ -5,15 +5,19 @@
    "days": 21,
    "gap": false,
    "ok": true,
-   "partial": [],
+   "partial": [
+    "2026-12-04"
+   ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1796456940"
+    "X-RateLimit-Reset": "1796493660"
    },
-   "unknown_tickers": [],
+   "unknown_tickers": [
+    "OBTC"
+   ],
    "vs_stored": {
-    "compared": 240,
+    "compared": 272,
     "differ": 0,
     "examples": []
    },
@@ -32,18 +36,18 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1796456940"
+    "X-RateLimit-Reset": "1796493660"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 220,
+    "compared": 231,
     "differ": 1,
     "examples": [
      [
       "2026-12-03",
       "invesco",
-      1.4,
-      0.0
+      0.0,
+      1.4
      ]
     ]
    },
@@ -54,7 +58,7 @@
    "window_days": 30
   },
   "HYPE": {
-   "changed": true,
+   "changed": false,
    "days": 22,
    "gap": false,
    "ok": true,
@@ -64,11 +68,11 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "55",
-    "X-RateLimit-Reset": "1796456940"
+    "X-RateLimit-Reset": "1796493660"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 61,
+    "compared": 64,
     "differ": 0,
     "examples": []
    },
@@ -89,11 +93,11 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "57",
-    "X-RateLimit-Reset": "1796456940"
+    "X-RateLimit-Reset": "1796493660"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 180,
+    "compared": 188,
     "differ": 0,
     "examples": []
    },
@@ -104,7 +108,7 @@
    "window_days": 30
   },
   "XRP": {
-   "changed": true,
+   "changed": false,
    "days": 22,
    "gap": false,
    "ok": true,
@@ -114,20 +118,13 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "56",
-    "X-RateLimit-Reset": "1796456940"
+    "X-RateLimit-Reset": "1796493660"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 102,
-    "differ": 1,
-    "examples": [
-     [
-      "2026-12-03",
-      "franklin",
-      3.5,
-      3.2
-     ]
-    ]
+    "compared": 107,
+    "differ": 0,
+    "examples": []
    },
    "window": [
     "2026-11-05",
@@ -136,5 +133,5 @@
    "window_days": 30
   }
  },
- "run_at": "2026-12-05T07:48:01Z"
+ "run_at": "2026-12-05T18:00:03Z"
 }

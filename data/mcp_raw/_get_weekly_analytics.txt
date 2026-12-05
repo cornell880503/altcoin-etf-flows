@@ -14,9 +14,9 @@
     {
       "symbol": "ETH",
       "asset": "ethereum",
-      "netFlowUsdM": -366.2,
+      "netFlowUsdM": -364.8,
       "tradingDays": 5,
-      "avgDailyUsdM": -73.2,
+      "avgDailyUsdM": -73,
       "positiveDays": 0,
       "negativeDays": 5
     },
@@ -144,6 +144,15 @@
       "tradingDays": 5,
       "avgDailyUsdM": 8.6,
       "positiveDays": 5,
+      "negativeDays": 0
+    },
+    {
+      "symbol": "INJ",
+      "asset": "inj",
+      "netFlowUsdM": 0,
+      "tradingDays": 5,
+      "avgDailyUsdM": 0,
+      "positiveDays": 0,
       "negativeDays": 0
     }
   ]
