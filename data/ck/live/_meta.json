@@ -42,7 +42,7 @@
   },
   "live": 24,
   "msgs": 1725635,
-  "newest_hour": "2026-12-06T05",
+  "newest_hour": "2026-12-06T06",
   "refreshes": 153,
   "resyncs": 0,
   "run": "47592965214",
@@ -60,19 +60,19 @@
   "2026-12-06T07"
  ],
  "kick": {
-  "at": "2026-12-06T06:01:25Z",
+  "at": "2026-12-06T07:01:24Z",
   "binspot.yml": "busy",
   "book-data.yml": "started",
   "ck-pulse.yml": "started",
   "fetch.yml": "started",
   "indicators.yml": "started",
-  "okx-history.yml": "started",
+  "okx-history.yml": "recent",
   "radar.yml": "started"
  },
  "published_at": "2026-12-06T07:01:23Z",
  "published_hour": "2026-12-06T06",
  "published_rev": "c21c6a7202537d52",
  "rounds": 1,
- "run_at": "2026-12-06T07:00:51Z",
- "secs": 32
+ "run_at": "2026-12-06T07:20:51Z",
+ "secs": 31
 }
