@@ -5,8 +5,8 @@
    "last": "2026-12-04",
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "48",
-    "X-RateLimit-Reset": "1796602500"
+    "X-RateLimit-Remaining": "50",
+    "X-RateLimit-Reset": "1796677380"
    },
    "returned": 19,
    "stored": 66,
@@ -17,8 +17,8 @@
    "last": "2026-12-04",
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "45",
-    "X-RateLimit-Reset": "1796602500"
+    "X-RateLimit-Remaining": "47",
+    "X-RateLimit-Reset": "1796677380"
    },
    "returned": 19,
    "stored": 66,
@@ -26,14 +26,14 @@
   },
   "BTC": {
    "first": "2026-09-04",
-   "last": "2026-12-06",
+   "last": "2026-12-07",
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "55",
-    "X-RateLimit-Reset": "1796602500"
+    "X-RateLimit-Remaining": "57",
+    "X-RateLimit-Reset": "1796677380"
    },
-   "returned": 30,
-   "stored": 94,
+   "returned": 31,
+   "stored": 95,
    "window_days": 30
   },
   "DOGE": {
@@ -41,8 +41,8 @@
    "last": "2026-12-04",
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "50",
-    "X-RateLimit-Reset": "1796602500"
+    "X-RateLimit-Remaining": "52",
+    "X-RateLimit-Reset": "1796677380"
    },
    "returned": 19,
    "stored": 65,
@@ -53,8 +53,8 @@
    "last": "2026-12-04",
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "44",
-    "X-RateLimit-Reset": "1796602500"
+    "X-RateLimit-Remaining": "46",
+    "X-RateLimit-Reset": "1796677380"
    },
    "returned": 19,
    "stored": 65,
@@ -62,14 +62,14 @@
   },
   "ETH": {
    "first": "2026-09-04",
-   "last": "2026-12-06",
+   "last": "2026-12-07",
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "54",
-    "X-RateLimit-Reset": "1796602500"
+    "X-RateLimit-Remaining": "56",
+    "X-RateLimit-Reset": "1796677380"
    },
-   "returned": 30,
-   "stored": 94,
+   "returned": 31,
+   "stored": 95,
    "window_days": 30
   },
   "HBAR": {
@@ -77,8 +77,8 @@
    "last": "2026-12-04",
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "47",
-    "X-RateLimit-Reset": "1796602500"
+    "X-RateLimit-Remaining": "49",
+    "X-RateLimit-Reset": "1796677380"
    },
    "returned": 19,
    "stored": 65,
@@ -86,14 +86,14 @@
   },
   "HYPE": {
    "first": "2026-09-04",
-   "last": "2026-12-06",
+   "last": "2026-12-07",
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "51",
-    "X-RateLimit-Reset": "1796602500"
+    "X-RateLimit-Remaining": "53",
+    "X-RateLimit-Reset": "1796677380"
    },
-   "returned": 30,
-   "stored": 94,
+   "returned": 31,
+   "stored": 95,
    "window_days": 30
   },
   "LINK": {
@@ -101,8 +101,8 @@
    "last": "2026-12-04",
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "49",
-    "X-RateLimit-Reset": "1796602500"
+    "X-RateLimit-Remaining": "51",
+    "X-RateLimit-Reset": "1796677380"
    },
    "returned": 19,
    "stored": 65,
@@ -113,8 +113,8 @@
    "last": "2026-12-04",
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "46",
-    "X-RateLimit-Reset": "1796602500"
+    "X-RateLimit-Remaining": "48",
+    "X-RateLimit-Reset": "1796677380"
    },
    "returned": 19,
    "stored": 64,
@@ -125,8 +125,8 @@
    "last": "2026-12-04",
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "42",
-    "X-RateLimit-Reset": "1796602500"
+    "X-RateLimit-Remaining": "44",
+    "X-RateLimit-Reset": "1796677380"
    },
    "returned": 19,
    "stored": 49,
@@ -134,14 +134,14 @@
   },
   "SOL": {
    "first": "2026-09-04",
-   "last": "2026-12-06",
+   "last": "2026-12-07",
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "53",
-    "X-RateLimit-Reset": "1796602500"
+    "X-RateLimit-Remaining": "55",
+    "X-RateLimit-Reset": "1796677380"
    },
-   "returned": 30,
-   "stored": 94,
+   "returned": 31,
+   "stored": 95,
    "window_days": 30
   },
   "SUI": {
@@ -149,8 +149,8 @@
    "last": "2026-12-04",
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "43",
-    "X-RateLimit-Reset": "1796602500"
+    "X-RateLimit-Remaining": "45",
+    "X-RateLimit-Reset": "1796677380"
    },
    "returned": 19,
    "stored": 65,
@@ -161,8 +161,8 @@
    "last": "2026-12-04",
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "41",
-    "X-RateLimit-Reset": "1796602500"
+    "X-RateLimit-Remaining": "43",
+    "X-RateLimit-Reset": "1796677380"
    },
    "returned": 19,
    "stored": 62,
@@ -170,14 +170,14 @@
   },
   "XRP": {
    "first": "2026-09-04",
-   "last": "2026-12-06",
+   "last": "2026-12-07",
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "52",
-    "X-RateLimit-Reset": "1796602500"
+    "X-RateLimit-Remaining": "54",
+    "X-RateLimit-Reset": "1796677380"
    },
-   "returned": 30,
-   "stored": 94,
+   "returned": 31,
+   "stored": 95,
    "window_days": 30
   },
   "ZEC": {
@@ -185,14 +185,14 @@
    "last": "2026-12-04",
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "40",
-    "X-RateLimit-Reset": "1796602500"
+    "X-RateLimit-Remaining": "42",
+    "X-RateLimit-Reset": "1796677380"
    },
    "returned": 19,
    "stored": 64,
    "window_days": 30
   }
  },
- "last_success": "2026-12-07T00:13:58Z",
- "run_at": "2026-12-07T00:13:58Z"
+ "last_success": "2026-12-07T21:01:54Z",
+ "run_at": "2026-12-07T21:01:54Z"
 }
