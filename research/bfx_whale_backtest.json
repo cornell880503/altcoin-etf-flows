@@ -1,7 +1,7 @@
 {
  "module": "scripts/bfx_whale.py",
  "from": "2021-01-01",
- "to": "2026-12-06",
+ "to": "2026-12-07",
  "rule": {
   "longs_jump": 0.01,
   "premium": 0.4,
@@ -797,9 +797,9 @@
  ],
  "longs_trend_30d": {
   "all": {
-   "n": 300,
-   "up": 0.513,
-   "median": 0.0039
+   "n": 301,
+   "up": 0.512,
+   "median": 0.0037
   },
   "up2": {
    "n": 70,
