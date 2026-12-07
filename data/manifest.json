@@ -3,6 +3,7 @@
   "BTC": {
    "first": "2024-01-11",
    "keys": [
+    "OBTC",
     "bitwise",
     "blackrock",
     "btcPrice",
@@ -19,8 +20,8 @@
     "vanEck",
     "wisdomTree"
    ],
-   "last": "2026-10-29",
-   "rows": 703
+   "last": "2026-12-04",
+   "rows": 728
   },
   "ETH": {
    "first": "2024-07-23",
@@ -83,12 +84,13 @@
     "twentyOneShares",
     "xrpPrice"
    ],
-   "last": "2026-11-17",
-   "rows": 210
+   "last": "2026-12-04",
+   "rows": 222
   }
  },
  "changed": [
-  "ETH"
+  "BTC",
+  "XRP"
  ],
- "updated_at": "2026-12-02T22:02:46Z"
+ "updated_at": "2026-12-07T19:02:48Z"
 }
