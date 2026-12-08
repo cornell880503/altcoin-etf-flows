@@ -6,29 +6,29 @@
    "last": "2026-12-08",
    "ok": true,
    "rows": 41,
-   "secs": 0.2
+   "secs": 1.0
   },
   "basis": {
    "first": "2020-08-01",
    "last": "2026-12-06",
    "ok": true,
    "rows": 2314,
-   "secs": 4.1
+   "secs": 5.7
   },
   "bitfinex": {
    "complete": {
     "btcusd_long": "2026-12-08",
     "ethbtc_long": "2026-12-08",
-    "fusd_rate": "2026-12-07",
+    "fusd_rate": "2026-12-08",
     "fusd_used": "2026-12-08",
-    "fust_rate": "2026-12-07",
+    "fust_rate": "2026-12-08",
     "fust_used": "2026-12-08"
    },
    "first": "2021-01-01",
    "last": "2026-12-08",
    "ok": true,
    "rows": 2168,
-   "secs": 24.5,
+   "secs": 24.3,
    "stats_pages": 4
   },
   "cftc": {
@@ -36,13 +36,13 @@
    "last": "2026-12-01",
    "ok": true,
    "rows": 452,
-   "secs": 1.1
+   "secs": 2.5
   },
   "coinbase": {
    "first": 1609459200,
-   "last": 1796688000,
+   "last": 1796691600,
    "ok": true,
-   "rows": 51996,
+   "rows": 51997,
    "secs": 0.6
   },
   "deribit": {
@@ -50,14 +50,14 @@
    "last": "2026-12-08",
    "ok": true,
    "rows": 41,
-   "secs": 1.0
+   "secs": 0.9
   },
   "fred": {
    "first": "2019-01-02",
    "last": "2026-12-07",
    "ok": true,
    "rows": 1986,
-   "secs": 3.3
+   "secs": 4.3
   },
   "funding": {
    "binance_est": {
@@ -70,36 +70,36 @@
    "last": "2026-12-07",
    "ok": true,
    "rows": 2533,
-   "secs": 2.8
+   "secs": 3.6
   },
   "mstr": {
    "first": "1998-07-01",
    "last": "2026-12-08",
    "ok": true,
    "rows": 382,
-   "secs": 0.4
+   "secs": 0.2
   },
   "okx_lending": {
    "first": "2024-07-18",
    "last": "2026-12-07",
    "ok": true,
    "rows": 873,
-   "secs": 0.3
+   "secs": 0.4
   },
   "stablecoins": {
    "first": "2017-11-29",
    "last": "2026-12-07",
    "ok": true,
    "rows": 3296,
-   "secs": 4.0
+   "secs": 3.4
   },
   "usdc_usdt": {
    "first": "2018-12-15",
    "last": "2026-12-06",
    "ok": true,
    "rows": 2747,
-   "secs": 0.8
+   "secs": 1.4
   }
  },
- "run_at": "2026-12-08T00:01:48Z"
+ "run_at": "2026-12-08T01:01:55Z"
 }
