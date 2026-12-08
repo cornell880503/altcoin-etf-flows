@@ -12,7 +12,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1796716920"
+    "X-RateLimit-Reset": "1796720520"
    },
    "unknown_tickers": [
     "OBTC"
@@ -37,7 +37,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1796716920"
+    "X-RateLimit-Reset": "1796720520"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -62,7 +62,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "55",
-    "X-RateLimit-Reset": "1796716920"
+    "X-RateLimit-Reset": "1796720520"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -88,7 +88,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "57",
-    "X-RateLimit-Reset": "1796716920"
+    "X-RateLimit-Reset": "1796720520"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -103,39 +103,30 @@
    "window_days": 30
   },
   "XRP": {
+   "changed": true,
    "days": 21,
-   "error": "reply not merged: 4 of 102 figures differ from the stored ones",
+   "gap": false,
+   "ok": true,
+   "partial": [
+    "2026-11-26"
+   ],
+   "rate_limit": {
+    "X-RateLimit-Limit": "60",
+    "X-RateLimit-Remaining": "56",
+    "X-RateLimit-Reset": "1796720520"
+   },
+   "unknown_tickers": [],
    "vs_stored": {
-    "compared": 102,
-    "differ": 4,
-    "examples": [
-     [
-      "2026-12-07",
-      "grayscale",
-      0.0,
-      -0.6
-     ],
-     [
-      "2026-12-07",
-      "canary",
-      0.0,
-      -10.3
-     ],
-     [
-      "2026-12-07",
-      "franklin",
-      0.0,
-      -2.2
-     ],
-     [
-      "2026-12-07",
-      "bitwise",
-      0.0,
-      -1.9
-     ]
-    ]
-   }
+    "compared": 100,
+    "differ": 0,
+    "examples": []
+   },
+   "window": [
+    "2026-11-09",
+    "2026-12-07"
+   ],
+   "window_days": 30
   }
  },
- "run_at": "2026-12-08T08:01:44Z"
+ "run_at": "2026-12-08T09:01:51Z"
 }
