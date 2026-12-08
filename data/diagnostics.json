@@ -13,10 +13,28 @@
    "skipped": "per-fund window from the API this run (data/flows_api/_funds_report.json)"
   },
   "XRP": {
-   "error": "The read operation timed out"
+   "CF-Cache-Status": "HIT",
+   "Content-Type": "text/html; charset=utf-8",
+   "Last-Modified": "Tue, 08 Dec 2026 08:01:51 GMT",
+   "Server": "cloudflare",
+   "X-Nextjs-Cache": "STALE",
+   "bytes": 827859,
+   "dated_arrays": [
+    "days"
+   ],
+   "historical_mentions": 0,
+   "partial": [],
+   "sessions": 30,
+   "status": 200,
+   "total_mismatch": [],
+   "unknown_tickers": [],
+   "url": "https://cryptoetf.today/en/xrp-etf-flows",
+   "used": "cols+daily",
+   "window": [
+    "2026-10-26",
+    "2026-12-07"
+   ]
   }
  },
- "failures": [
-  "XRP: The read operation timed out"
- ]
+ "failures": []
 }

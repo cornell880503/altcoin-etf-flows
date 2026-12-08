@@ -12,7 +12,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1796713320"
+    "X-RateLimit-Reset": "1796716920"
    },
    "unknown_tickers": [
     "OBTC"
@@ -37,7 +37,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1796713320"
+    "X-RateLimit-Reset": "1796716920"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -62,7 +62,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "55",
-    "X-RateLimit-Reset": "1796713320"
+    "X-RateLimit-Reset": "1796716920"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -88,7 +88,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "57",
-    "X-RateLimit-Reset": "1796713320"
+    "X-RateLimit-Reset": "1796716920"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -117,9 +117,9 @@
      ],
      [
       "2026-12-07",
-      "bitwise",
+      "canary",
       0.0,
-      -1.9
+      -10.3
      ],
      [
       "2026-12-07",
@@ -129,13 +129,13 @@
      ],
      [
       "2026-12-07",
-      "canary",
+      "bitwise",
       0.0,
-      -10.3
+      -1.9
      ]
     ]
    }
   }
  },
- "run_at": "2026-12-08T07:01:45Z"
+ "run_at": "2026-12-08T08:01:44Z"
 }
