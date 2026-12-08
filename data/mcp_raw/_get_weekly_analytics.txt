@@ -1,32 +1,32 @@
 {
-  "from": "2026-12-01",
-  "to": "2026-12-07",
+  "from": "2026-12-02",
+  "to": "2026-12-08",
   "assets": [
     {
       "symbol": "BTC",
       "asset": "bitcoin",
-      "netFlowUsdM": -1375.6,
+      "netFlowUsdM": -1061.1,
       "tradingDays": 4,
-      "avgDailyUsdM": -343.9,
+      "avgDailyUsdM": -265.3,
       "positiveDays": 1,
-      "negativeDays": 3
+      "negativeDays": 2
     },
     {
       "symbol": "ETH",
       "asset": "ethereum",
-      "netFlowUsdM": -234,
+      "netFlowUsdM": -233.5,
       "tradingDays": 4,
-      "avgDailyUsdM": -58.5,
+      "avgDailyUsdM": -58.4,
       "positiveDays": 0,
-      "negativeDays": 4
+      "negativeDays": 3
     },
     {
       "symbol": "SOL",
       "asset": "solana",
-      "netFlowUsdM": 1.4,
+      "netFlowUsdM": -0.1,
       "tradingDays": 4,
-      "avgDailyUsdM": 0.4,
-      "positiveDays": 1,
+      "avgDailyUsdM": 0,
+      "positiveDays": 0,
       "negativeDays": 1
     },
     {
@@ -41,17 +41,17 @@
     {
       "symbol": "HYP",
       "asset": "hyp",
-      "netFlowUsdM": 0.8,
+      "netFlowUsdM": -1.4,
       "tradingDays": 4,
-      "avgDailyUsdM": 0.2,
-      "positiveDays": 1,
+      "avgDailyUsdM": -0.4,
+      "positiveDays": 0,
       "negativeDays": 1
     },
     {
       "symbol": "DOGE",
       "asset": "doge",
       "netFlowUsdM": 0,
-      "tradingDays": 4,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -60,7 +60,7 @@
       "symbol": "LINK",
       "asset": "link",
       "netFlowUsdM": -0.7,
-      "tradingDays": 4,
+      "tradingDays": 3,
       "avgDailyUsdM": -0.2,
       "positiveDays": 0,
       "negativeDays": 1
@@ -69,7 +69,7 @@
       "symbol": "AVAX",
       "asset": "avax",
       "netFlowUsdM": 0,
-      "tradingDays": 4,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -77,17 +77,17 @@
     {
       "symbol": "HBAR",
       "asset": "hbar",
-      "netFlowUsdM": -0.1,
-      "tradingDays": 4,
+      "netFlowUsdM": 0,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
-      "negativeDays": 1
+      "negativeDays": 0
     },
     {
       "symbol": "LTC",
       "asset": "ltc",
       "netFlowUsdM": 0,
-      "tradingDays": 4,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -96,8 +96,8 @@
       "symbol": "BNB",
       "asset": "bnb",
       "netFlowUsdM": -0.2,
-      "tradingDays": 4,
-      "avgDailyUsdM": 0,
+      "tradingDays": 3,
+      "avgDailyUsdM": -0.1,
       "positiveDays": 0,
       "negativeDays": 1
     },
@@ -105,7 +105,7 @@
       "symbol": "DOT",
       "asset": "dot",
       "netFlowUsdM": 0,
-      "tradingDays": 4,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -113,18 +113,18 @@
     {
       "symbol": "SUI",
       "asset": "sui",
-      "netFlowUsdM": 3.1,
-      "tradingDays": 4,
-      "avgDailyUsdM": 0.8,
+      "netFlowUsdM": 3,
+      "tradingDays": 3,
+      "avgDailyUsdM": 1,
       "positiveDays": 1,
-      "negativeDays": 0
+      "negativeDays": 1
     },
     {
       "symbol": "NEAR",
       "asset": "near",
       "netFlowUsdM": 24.3,
-      "tradingDays": 4,
-      "avgDailyUsdM": 6.1,
+      "tradingDays": 3,
+      "avgDailyUsdM": 8.1,
       "positiveDays": 2,
       "negativeDays": 1
     },
@@ -132,7 +132,7 @@
       "symbol": "TRX",
       "asset": "trx",
       "netFlowUsdM": 0,
-      "tradingDays": 4,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -140,17 +140,17 @@
     {
       "symbol": "ZEC",
       "asset": "zec",
-      "netFlowUsdM": 41.2,
-      "tradingDays": 4,
-      "avgDailyUsdM": 10.3,
-      "positiveDays": 4,
+      "netFlowUsdM": 38.9,
+      "tradingDays": 3,
+      "avgDailyUsdM": 13,
+      "positiveDays": 3,
       "negativeDays": 0
     },
     {
       "symbol": "INJ",
       "asset": "inj",
       "netFlowUsdM": 0,
-      "tradingDays": 4,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
