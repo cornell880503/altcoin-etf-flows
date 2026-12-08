@@ -5,20 +5,20 @@
     {
       "symbol": "BTC",
       "asset": "bitcoin",
-      "netFlowUsdM": -1061.1,
+      "netFlowUsdM": -1031.1,
       "tradingDays": 4,
-      "avgDailyUsdM": -265.3,
-      "positiveDays": 1,
+      "avgDailyUsdM": -257.8,
+      "positiveDays": 2,
       "negativeDays": 2
     },
     {
       "symbol": "ETH",
       "asset": "ethereum",
-      "netFlowUsdM": -233.4,
+      "netFlowUsdM": -237.1,
       "tradingDays": 4,
-      "avgDailyUsdM": -58.4,
+      "avgDailyUsdM": -59.3,
       "positiveDays": 0,
-      "negativeDays": 3
+      "negativeDays": 4
     },
     {
       "symbol": "SOL",
@@ -32,11 +32,11 @@
     {
       "symbol": "XRP",
       "asset": "xrp",
-      "netFlowUsdM": 0.6,
+      "netFlowUsdM": -1.9,
       "tradingDays": 4,
-      "avgDailyUsdM": 0.1,
+      "avgDailyUsdM": -0.5,
       "positiveDays": 1,
-      "negativeDays": 0
+      "negativeDays": 1
     },
     {
       "symbol": "HYP",
@@ -51,7 +51,7 @@
       "symbol": "DOGE",
       "asset": "doge",
       "netFlowUsdM": 0,
-      "tradingDays": 3,
+      "tradingDays": 4,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -105,7 +105,7 @@
       "symbol": "DOT",
       "asset": "dot",
       "netFlowUsdM": 0,
-      "tradingDays": 3,
+      "tradingDays": 4,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -114,8 +114,8 @@
       "symbol": "SUI",
       "asset": "sui",
       "netFlowUsdM": 3,
-      "tradingDays": 3,
-      "avgDailyUsdM": 1,
+      "tradingDays": 4,
+      "avgDailyUsdM": 0.7,
       "positiveDays": 1,
       "negativeDays": 1
     },
