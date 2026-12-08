@@ -13,8 +13,10 @@
    "skipped": "per-fund window from the API this run (data/flows_api/_funds_report.json)"
   },
   "XRP": {
-   "skipped": "per-fund window from the API this run (data/flows_api/_funds_report.json)"
+   "error": "The read operation timed out"
   }
  },
- "failures": []
+ "failures": [
+  "XRP: The read operation timed out"
+ ]
 }
