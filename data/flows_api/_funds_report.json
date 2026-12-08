@@ -11,7 +11,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1796695320"
+    "X-RateLimit-Reset": "1796698920"
    },
    "unknown_tickers": [
     "OBTC"
@@ -28,7 +28,7 @@
    "window_days": 30
   },
   "ETH": {
-   "changed": true,
+   "changed": false,
    "days": 19,
    "gap": false,
    "ok": true,
@@ -36,20 +36,13 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1796695320"
+    "X-RateLimit-Reset": "1796698920"
    },
    "unknown_tickers": [],
    "vs_stored": {
     "compared": 209,
-    "differ": 1,
-    "examples": [
-     [
-      "2026-12-04",
-      "blackrock",
-      -63.7,
-      -63.6
-     ]
-    ]
+    "differ": 0,
+    "examples": []
    },
    "window": [
     "2026-11-09",
@@ -67,8 +60,8 @@
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1796695380"
+    "X-RateLimit-Remaining": "59",
+    "X-RateLimit-Reset": "1796698980"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -93,7 +86,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "57",
-    "X-RateLimit-Reset": "1796695320"
+    "X-RateLimit-Reset": "1796698920"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -117,8 +110,8 @@
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1796695380"
+    "X-RateLimit-Remaining": "56",
+    "X-RateLimit-Reset": "1796698920"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -133,5 +126,5 @@
    "window_days": 30
   }
  },
- "run_at": "2026-12-08T02:01:54Z"
+ "run_at": "2026-12-08T03:01:53Z"
 }
