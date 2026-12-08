@@ -1,52 +1,54 @@
 {
  "binspot": {
-  "age_h": 936.4,
-  "at": "2026-12-08T10:30:30Z",
+  "age_h": 939.4,
+  "at": "2026-12-08T13:30:39Z",
   "dead": [],
-  "errors": [],
+  "errors": [
+   "13:01:01 stream: Connection closed (code 1001)"
+  ],
   "exact": {
    "BTC": [
-    16.5,
-    32.4
+    3.4,
+    4.3
    ],
    "ETH": [
-    30.7,
-    33.7
+    11.6,
+    10.5
    ]
   },
   "final": false,
   "gaps": {
    "AAVE": 3,
-   "ADA": 3,
-   "APT": 1,
-   "ARB": 2,
-   "ATOM": 2,
-   "AVAX": 2,
-   "BNB": 5,
-   "BTC": 5,
-   "DOGE": 2,
-   "DOT": 1,
-   "ETH": 5,
-   "LINK": 2,
-   "LTC": 2,
-   "NEAR": 2,
-   "SOL": 3,
-   "SUI": 3,
+   "ADA": 4,
+   "APT": 2,
+   "ARB": 3,
+   "ATOM": 3,
+   "AVAX": 3,
+   "BNB": 6,
+   "BTC": 6,
+   "DOGE": 3,
+   "DOT": 2,
+   "ETH": 6,
+   "LINK": 3,
+   "LTC": 3,
+   "NEAR": 3,
+   "SOL": 4,
+   "SUI": 4,
    "UNI": 2,
-   "XRP": 5,
-   "ZEC": 5
+   "XRP": 6,
+   "ZEC": 6
   },
   "levels": {
-   "BTC": 82182,
-   "ETH": 31936
+   "BTC": 82300,
+   "ETH": 31899
   },
   "live": 24,
-  "msgs": 82817,
-  "newest_hour": "2026-12-08T12",
-  "refreshes": 8,
-  "resyncs": 0,
+  "msgs": 1488886,
+  "newest_hour": "2026-12-08T13",
+  "refreshes": 151,
+  "resyncs": 24,
   "run": "48038371174",
-  "snaps": 8,
+  "snaps": 175,
   "to": null,
   "waiting": []
  },
@@ -60,19 +62,19 @@
   "2026-12-08T14"
  ],
  "kick": {
-  "at": "2026-12-08T13:01:33Z",
+  "at": "2026-12-08T14:01:27Z",
   "binspot.yml": "busy",
   "book-data.yml": "started",
   "ck-pulse.yml": "started",
   "fetch.yml": "started",
   "indicators.yml": "started",
-  "okx-history.yml": "recent",
-  "radar.yml": "started"
+  "okx-history.yml": "started",
+  "radar.yml": "recent"
  },
  "published_at": "2026-12-08T14:01:25Z",
  "published_hour": "2026-12-08T13",
  "published_rev": "7ef8171ea7b42084",
  "rounds": 1,
- "run_at": "2026-12-08T14:00:53Z",
- "secs": 34
+ "run_at": "2026-12-08T14:20:53Z",
+ "secs": 33
 }
