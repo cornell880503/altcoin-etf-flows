@@ -7,13 +7,13 @@
       "symbol": "BTC",
       "asset": "bitcoin",
       "date": "2026-12-07",
-      "netFlowUsdM": 30
+      "netFlowUsdM": 333.5
     },
     {
       "symbol": "ETH",
       "asset": "ethereum",
       "date": "2026-12-07",
-      "netFlowUsdM": -3.6
+      "netFlowUsdM": -30.5
     },
     {
       "symbol": "SOL",
@@ -115,6 +115,6 @@
       "netFlowUsdM": null
     }
   ],
-  "totalUsdM": 23.9,
-  "updatedAt": "2026-12-08T03:50:40.637Z"
+  "totalUsdM": 300.6,
+  "updatedAt": "2026-12-08T05:01:48.627Z"
 }

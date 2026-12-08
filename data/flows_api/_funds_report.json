@@ -12,15 +12,34 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1796701860"
+    "X-RateLimit-Reset": "1796706120"
    },
    "unknown_tickers": [
     "OBTC"
    ],
    "vs_stored": {
-    "compared": 246,
-    "differ": 0,
-    "examples": []
+    "compared": 258,
+    "differ": 3,
+    "examples": [
+     [
+      "2026-12-07",
+      "morganStanley",
+      0.0,
+      -40.2
+     ],
+     [
+      "2026-12-07",
+      "fidelity",
+      0.0,
+      340.4
+     ],
+     [
+      "2026-12-07",
+      "vanEck",
+      0.0,
+      3.4
+     ]
+    ]
    },
    "window": [
     "2026-11-09",
@@ -33,19 +52,48 @@
    "days": 20,
    "gap": false,
    "ok": true,
-   "partial": [
-    "2026-12-07"
-   ],
+   "partial": [],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1796701860"
+    "X-RateLimit-Reset": "1796706120"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 209,
-    "differ": 0,
-    "examples": []
+    "compared": 220,
+    "differ": 5,
+    "examples": [
+     [
+      "2026-12-07",
+      "grayscaleCrypto",
+      0.0,
+      -29.2
+     ],
+     [
+      "2026-12-07",
+      "grayscale",
+      0.0,
+      19.9
+     ],
+     [
+      "2026-12-07",
+      "fidelity",
+      0.0,
+      -11.2
+     ],
+     [
+      "2026-12-07",
+      "bitwise",
+      0.0,
+      1.0
+     ],
+     [
+      "2026-12-07",
+      "morganStanleyEth",
+      0.0,
+      -7.3
+     ]
+    ]
    },
    "window": [
     "2026-11-09",
@@ -59,17 +107,16 @@
    "gap": false,
    "ok": true,
    "partial": [
-    "2026-11-26",
-    "2026-12-07"
+    "2026-11-26"
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "55",
-    "X-RateLimit-Reset": "1796701860"
+    "X-RateLimit-Reset": "1796706120"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 58,
+    "compared": 61,
     "differ": 0,
     "examples": []
    },
@@ -91,11 +138,11 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "57",
-    "X-RateLimit-Reset": "1796701860"
+    "X-RateLimit-Reset": "1796706120"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 170,
+    "compared": 177,
     "differ": 0,
     "examples": []
    },
@@ -106,7 +153,7 @@
    "window_days": 30
   },
   "XRP": {
-   "changed": true,
+   "changed": false,
    "days": 21,
    "gap": false,
    "ok": true,
@@ -117,11 +164,11 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "56",
-    "X-RateLimit-Reset": "1796701860"
+    "X-RateLimit-Reset": "1796706120"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 97,
+    "compared": 98,
     "differ": 0,
     "examples": []
    },
@@ -132,5 +179,5 @@
    "window_days": 30
   }
  },
- "run_at": "2026-12-08T03:50:31Z"
+ "run_at": "2026-12-08T05:01:38Z"
 }
