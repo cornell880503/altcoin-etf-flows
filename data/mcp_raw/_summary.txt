@@ -7,19 +7,19 @@
       "symbol": "BTC",
       "asset": "bitcoin",
       "date": "2026-12-08",
-      "netFlowUsdM": -15.9
+      "netFlowUsdM": 418.2
     },
     {
       "symbol": "ETH",
       "asset": "ethereum",
       "date": "2026-12-08",
-      "netFlowUsdM": -22.6
+      "netFlowUsdM": -10.3
     },
     {
       "symbol": "SOL",
       "asset": "solana",
       "date": "2026-12-08",
-      "netFlowUsdM": -2.7
+      "netFlowUsdM": -12
     },
     {
       "symbol": "XRP",
@@ -106,6 +106,6 @@
       "netFlowUsdM": 0
     }
   ],
-  "totalUsdM": -73.1,
-  "updatedAt": "2026-12-09T13:01:42.944Z"
+  "totalUsdM": 364,
+  "updatedAt": "2026-12-09T14:02:11.728Z"
 }

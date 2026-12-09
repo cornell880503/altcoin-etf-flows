@@ -5,27 +5,27 @@
     {
       "symbol": "BTC",
       "asset": "bitcoin",
-      "netFlowUsdM": -1053.3,
+      "netFlowUsdM": -619.2,
       "tradingDays": 4,
-      "avgDailyUsdM": -263.3,
-      "positiveDays": 1,
-      "negativeDays": 3
+      "avgDailyUsdM": -154.8,
+      "positiveDays": 2,
+      "negativeDays": 2
     },
     {
       "symbol": "ETH",
       "asset": "ethereum",
-      "netFlowUsdM": -281.4,
+      "netFlowUsdM": -269.1,
       "tradingDays": 4,
-      "avgDailyUsdM": -70.3,
+      "avgDailyUsdM": -67.3,
       "positiveDays": 0,
       "negativeDays": 4
     },
     {
       "symbol": "SOL",
       "asset": "solana",
-      "netFlowUsdM": -2.7,
+      "netFlowUsdM": -12,
       "tradingDays": 4,
-      "avgDailyUsdM": -0.7,
+      "avgDailyUsdM": -3,
       "positiveDays": 0,
       "negativeDays": 1
     },
