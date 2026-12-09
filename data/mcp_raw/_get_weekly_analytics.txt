@@ -5,7 +5,7 @@
     {
       "symbol": "BTC",
       "asset": "bitcoin",
-      "netFlowUsdM": -1053.2,
+      "netFlowUsdM": -1053.3,
       "tradingDays": 4,
       "avgDailyUsdM": -263.3,
       "positiveDays": 1,
@@ -32,9 +32,9 @@
     {
       "symbol": "XRP",
       "asset": "xrp",
-      "netFlowUsdM": -27.4,
+      "netFlowUsdM": -33.3,
       "tradingDays": 4,
-      "avgDailyUsdM": -6.8,
+      "avgDailyUsdM": -8.3,
       "positiveDays": 1,
       "negativeDays": 2
     },
@@ -150,7 +150,7 @@
       "symbol": "INJ",
       "asset": "inj",
       "netFlowUsdM": 0,
-      "tradingDays": 3,
+      "tradingDays": 4,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
