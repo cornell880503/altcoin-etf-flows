@@ -3,32 +3,32 @@
  "parts": {
   "appstore": {
    "first": "2026-10-29",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "ok": true,
-   "rows": 41,
-   "secs": 0.5
+   "rows": 42,
+   "secs": 0.2
   },
   "basis": {
    "first": "2020-08-01",
    "last": "2026-12-07",
    "ok": true,
    "rows": 2315,
-   "secs": 5.6
+   "secs": 8.7
   },
   "bitfinex": {
    "complete": {
-    "btcusd_long": "2026-12-08",
-    "ethbtc_long": "2026-12-08",
+    "btcusd_long": "2026-12-09",
+    "ethbtc_long": "2026-12-09",
     "fusd_rate": "2026-12-08",
-    "fusd_used": "2026-12-08",
+    "fusd_used": "2026-12-09",
     "fust_rate": "2026-12-08",
-    "fust_used": "2026-12-08"
+    "fust_used": "2026-12-09"
    },
    "first": "2021-01-01",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "ok": true,
-   "rows": 2168,
-   "secs": 24.4,
+   "rows": 2169,
+   "secs": 24.5,
    "stats_pages": 4
   },
   "cftc": {
@@ -40,66 +40,66 @@
   },
   "coinbase": {
    "first": 1609459200,
-   "last": 1796770800,
+   "last": 1796774400,
    "ok": true,
-   "rows": 52019,
-   "secs": 0.5
+   "rows": 52020,
+   "secs": 0.6
   },
   "deribit": {
    "first": "2026-10-29",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "ok": true,
-   "rows": 41,
-   "secs": 0.9
+   "rows": 42,
+   "secs": 1.0
   },
   "fred": {
    "first": "2019-01-02",
    "last": "2026-12-08",
    "ok": true,
    "rows": 1987,
-   "secs": 3.3
+   "secs": 7.0
   },
   "funding": {
    "binance_est": {
-    "asked": 0,
+    "asked": 1,
     "mae_pct8h": 0.000228,
     "new_days": 0,
     "overlap_days": 73
    },
    "first": "2020-01-01",
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "ok": true,
-   "rows": 2533,
-   "secs": 3.4
+   "rows": 2534,
+   "secs": 4.4
   },
   "mstr": {
    "first": "1998-07-01",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "ok": true,
-   "rows": 382,
-   "secs": 0.3
+   "rows": 383,
+   "secs": 0.6
   },
   "okx_lending": {
    "first": "2024-07-18",
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "ok": true,
-   "rows": 873,
-   "secs": 0.3
+   "rows": 874,
+   "secs": 0.4
   },
   "stablecoins": {
    "first": "2017-11-29",
    "last": "2026-12-08",
    "ok": true,
    "rows": 3297,
-   "secs": 3.2
+   "secs": 6.0
   },
   "usdc_usdt": {
    "first": "2018-12-15",
    "last": "2026-12-07",
    "ok": true,
    "rows": 2748,
-   "secs": 2.6
+   "secs": 2.2
   }
  },
- "run_at": "2026-12-08T23:01:35Z"
+ "run_at": "2026-12-09T00:03:13Z"
 }
