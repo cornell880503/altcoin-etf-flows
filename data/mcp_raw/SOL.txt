@@ -3,10 +3,6 @@
   "windowDays": 30,
   "days": [
     {
-      "date": "2026-11-08",
-      "netFlowUsdM": 0
-    },
-    {
       "date": "2026-11-09",
       "netFlowUsdM": -10.6
     },
@@ -124,8 +120,8 @@
     },
     {
       "date": "2026-12-08",
-      "netFlowUsdM": 0
+      "netFlowUsdM": 0.2
     }
   ],
-  "updatedAt": "2026-12-08T23:34:37.421Z"
+  "updatedAt": "2026-12-09T01:01:01.848Z"
 }
