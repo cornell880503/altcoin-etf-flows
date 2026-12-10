@@ -6,14 +6,14 @@
    "last": "2026-12-10",
    "ok": true,
    "rows": 43,
-   "secs": 0.7
+   "secs": 0.2
   },
   "basis": {
    "first": "2020-08-01",
    "last": "2026-12-09",
    "ok": true,
    "rows": 2317,
-   "secs": 5.5
+   "secs": 6.3
   },
   "bitfinex": {
    "complete": {
@@ -28,7 +28,7 @@
    "last": "2026-12-10",
    "ok": true,
    "rows": 2170,
-   "secs": 24.5,
+   "secs": 24.4,
    "stats_pages": 4
   },
   "cftc": {
@@ -36,13 +36,13 @@
    "last": "2026-12-01",
    "ok": true,
    "rows": 452,
-   "secs": 0.4
+   "secs": 7.2
   },
   "coinbase": {
    "first": 1609459200,
-   "last": 1796900400,
+   "last": 1796904000,
    "ok": true,
-   "rows": 52055,
+   "rows": 52056,
    "secs": 0.6
   },
   "deribit": {
@@ -50,14 +50,13 @@
    "last": "2026-12-10",
    "ok": true,
    "rows": 43,
-   "secs": 0.7
+   "secs": 0.9
   },
   "fred": {
-   "first": "2019-01-02",
-   "last": "2026-12-09",
-   "ok": true,
-   "rows": 1988,
-   "secs": 3.4
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "ok": false,
+   "secs": 2.9,
+   "trace": "^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 404: Not Found\n"
   },
   "funding": {
    "binance_est": {
@@ -70,36 +69,36 @@
    "last": "2026-12-09",
    "ok": true,
    "rows": 2535,
-   "secs": 3.5
+   "secs": 2.8
   },
   "mstr": {
    "first": "1998-07-01",
    "last": "2026-12-10",
    "ok": true,
    "rows": 384,
-   "secs": 0.2
+   "secs": 0.4
   },
   "okx_lending": {
    "first": "2024-07-18",
    "last": "2026-12-09",
    "ok": true,
    "rows": 875,
-   "secs": 0.3
+   "secs": 0.2
   },
   "stablecoins": {
    "first": "2017-11-29",
    "last": "2026-12-10",
    "ok": true,
    "rows": 3299,
-   "secs": 3.3
+   "secs": 4.5
   },
   "usdc_usdt": {
    "first": "2018-12-15",
    "last": "2026-12-09",
    "ok": true,
    "rows": 2750,
-   "secs": 1.3
+   "secs": 1.2
   }
  },
- "run_at": "2026-12-10T11:01:42Z"
+ "run_at": "2026-12-10T12:01:57Z"
 }
