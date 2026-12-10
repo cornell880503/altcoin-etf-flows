@@ -5,10 +5,10 @@
     {
       "symbol": "BTC",
       "asset": "bitcoin",
-      "netFlowUsdM": 96.5,
+      "netFlowUsdM": 226.6,
       "tradingDays": 4,
-      "avgDailyUsdM": 24.1,
-      "positiveDays": 2,
+      "avgDailyUsdM": 56.6,
+      "positiveDays": 3,
       "negativeDays": 1
     },
     {
@@ -23,11 +23,11 @@
     {
       "symbol": "SOL",
       "asset": "solana",
-      "netFlowUsdM": -12,
+      "netFlowUsdM": -21.4,
       "tradingDays": 4,
-      "avgDailyUsdM": -3,
+      "avgDailyUsdM": -5.3,
       "positiveDays": 0,
-      "negativeDays": 1
+      "negativeDays": 2
     },
     {
       "symbol": "XRP",
@@ -60,7 +60,7 @@
       "symbol": "LINK",
       "asset": "link",
       "netFlowUsdM": -0.7,
-      "tradingDays": 3,
+      "tradingDays": 4,
       "avgDailyUsdM": -0.2,
       "positiveDays": 0,
       "negativeDays": 1
