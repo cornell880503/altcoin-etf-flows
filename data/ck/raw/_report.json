@@ -6,14 +6,14 @@
    "last": "2026-12-10",
    "ok": true,
    "rows": 43,
-   "secs": 1.4
+   "secs": 0.2
   },
   "basis": {
    "first": "2020-08-01",
    "last": "2026-12-08",
    "ok": true,
    "rows": 2316,
-   "secs": 7.0
+   "secs": 6.6
   },
   "bitfinex": {
    "complete": {
@@ -36,28 +36,28 @@
    "last": "2026-12-01",
    "ok": true,
    "rows": 452,
-   "secs": 0.9
+   "secs": 0.6
   },
   "coinbase": {
    "first": 1609459200,
-   "last": 1796875200,
+   "last": 1796878800,
    "ok": true,
-   "rows": 52048,
-   "secs": 0.6
+   "rows": 52049,
+   "secs": 0.7
   },
   "deribit": {
    "first": "2026-10-29",
    "last": "2026-12-10",
    "ok": true,
    "rows": 43,
-   "secs": 1.0
+   "secs": 0.8
   },
   "fred": {
    "first": "2019-01-02",
    "last": "2026-12-09",
    "ok": true,
    "rows": 1988,
-   "secs": 3.7
+   "secs": 5.5
   },
   "funding": {
    "binance_est": {
@@ -70,36 +70,36 @@
    "last": "2026-12-09",
    "ok": true,
    "rows": 2535,
-   "secs": 3.2
+   "secs": 3.7
   },
   "mstr": {
    "first": "1998-07-01",
    "last": "2026-12-10",
    "ok": true,
    "rows": 384,
-   "secs": 0.6
+   "secs": 0.3
   },
   "okx_lending": {
    "first": "2024-07-18",
    "last": "2026-12-09",
    "ok": true,
    "rows": 875,
-   "secs": 0.2
+   "secs": 0.3
   },
   "stablecoins": {
    "first": "2017-11-29",
    "last": "2026-12-10",
    "ok": true,
    "rows": 3299,
-   "secs": 4.0
+   "secs": 3.5
   },
   "usdc_usdt": {
    "first": "2018-12-15",
    "last": "2026-12-09",
    "ok": true,
    "rows": 2750,
-   "secs": 0.9
+   "secs": 0.8
   }
  },
- "run_at": "2026-12-10T04:01:52Z"
+ "run_at": "2026-12-10T05:01:52Z"
 }
