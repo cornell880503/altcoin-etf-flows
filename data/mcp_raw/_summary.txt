@@ -19,13 +19,13 @@
       "symbol": "SOL",
       "asset": "solana",
       "date": "2026-12-09",
-      "netFlowUsdM": -9.4
+      "netFlowUsdM": -9.6
     },
     {
       "symbol": "XRP",
       "asset": "xrp",
       "date": "2026-12-09",
-      "netFlowUsdM": 0
+      "netFlowUsdM": -1.6
     },
     {
       "symbol": "HYP",
@@ -107,6 +107,6 @@
       "netFlowUsdM": null
     }
   ],
-  "totalUsdM": 173.5,
-  "updatedAt": "2026-12-10T11:01:55.920Z"
+  "totalUsdM": 171.7,
+  "updatedAt": "2026-12-10T12:02:27.141Z"
 }
