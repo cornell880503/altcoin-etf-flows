@@ -1,7 +1,7 @@
 {
  "assets": {
   "BTC": {
-   "changed": true,
+   "changed": false,
    "days": 21,
    "gap": false,
    "ok": true,
@@ -11,7 +11,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1797001320"
+    "X-RateLimit-Reset": "1797004920"
    },
    "unknown_tickers": [
     "OBTC"
@@ -36,7 +36,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1797001320"
+    "X-RateLimit-Reset": "1797004920"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -60,8 +60,8 @@
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1797001380"
+    "X-RateLimit-Remaining": "55",
+    "X-RateLimit-Reset": "1797004920"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -86,7 +86,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "57",
-    "X-RateLimit-Reset": "1797001320"
+    "X-RateLimit-Reset": "1797004920"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -111,7 +111,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "56",
-    "X-RateLimit-Reset": "1797001320"
+    "X-RateLimit-Reset": "1797004920"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -126,5 +126,5 @@
    "window_days": 30
   }
  },
- "run_at": "2026-12-11T15:01:52Z"
+ "run_at": "2026-12-11T16:01:52Z"
 }
