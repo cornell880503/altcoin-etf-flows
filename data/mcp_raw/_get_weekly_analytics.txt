@@ -5,7 +5,7 @@
     {
       "symbol": "BTC",
       "asset": "bitcoin",
-      "netFlowUsdM": 747.7,
+      "netFlowUsdM": 747.6,
       "tradingDays": 4,
       "avgDailyUsdM": 186.9,
       "positiveDays": 3,
@@ -105,7 +105,7 @@
       "symbol": "DOT",
       "asset": "dot",
       "netFlowUsdM": 0,
-      "tradingDays": 3,
+      "tradingDays": 4,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -114,8 +114,8 @@
       "symbol": "SUI",
       "asset": "sui",
       "netFlowUsdM": 1.4,
-      "tradingDays": 3,
-      "avgDailyUsdM": 0.5,
+      "tradingDays": 4,
+      "avgDailyUsdM": 0.3,
       "positiveDays": 1,
       "negativeDays": 0
     },
