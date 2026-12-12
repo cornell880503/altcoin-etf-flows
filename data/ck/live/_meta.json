@@ -1,17 +1,17 @@
 {
  "binspot": {
-  "age_h": 1027.2,
-  "at": "2026-12-12T05:16:44Z",
+  "age_h": 1030.2,
+  "at": "2026-12-12T08:16:52Z",
   "dead": [],
   "errors": [],
   "exact": {
    "BTC": [
-    6.1,
-    10.4
+    5.9,
+    10.6
    ],
    "ETH": [
-    14.9,
-    14.1
+    15.0,
+    14.0
    ]
   },
   "final": false,
@@ -37,16 +37,16 @@
    "ZEC": 6
   },
   "levels": {
-   "BTC": 88357,
-   "ETH": 34488
+   "BTC": 88550,
+   "ETH": 34573
   },
   "live": 24,
-  "msgs": 77215,
-  "newest_hour": "2026-12-12T07",
-  "refreshes": 7,
+  "msgs": 1137618,
+  "newest_hour": "2026-12-12T08",
+  "refreshes": 151,
   "resyncs": 0,
   "run": "48934214491",
-  "snaps": 7,
+  "snaps": 151,
   "to": null,
   "waiting": []
  },
@@ -60,7 +60,7 @@
   "2026-12-12T09"
  ],
  "kick": {
-  "at": "2026-12-12T08:01:33Z",
+  "at": "2026-12-12T09:01:33Z",
   "binspot.yml": "busy",
   "book-data.yml": "started",
   "ck-pulse.yml": "started",
@@ -73,6 +73,6 @@
  "published_hour": "2026-12-12T08",
  "published_rev": "d7bf423299299c3b",
  "rounds": 1,
- "run_at": "2026-12-12T09:00:53Z",
+ "run_at": "2026-12-12T09:20:53Z",
  "secs": 34
 }
