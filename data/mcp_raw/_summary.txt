@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-11",
+  "today": "2026-12-12",
   "referenceDate": "2026-12-10",
   "referenceIsToday": false,
   "assets": [
@@ -7,13 +7,13 @@
       "symbol": "BTC",
       "asset": "bitcoin",
       "date": "2026-12-10",
-      "netFlowUsdM": -41
+      "netFlowUsdM": -41.1
     },
     {
       "symbol": "ETH",
       "asset": "ethereum",
       "date": "2026-12-10",
-      "netFlowUsdM": 19.1
+      "netFlowUsdM": 19
     },
     {
       "symbol": "SOL",
@@ -79,7 +79,7 @@
       "symbol": "SUI",
       "asset": "sui",
       "date": "2026-12-10",
-      "netFlowUsdM": 0
+      "netFlowUsdM": 2.9
     },
     {
       "symbol": "NEAR",
@@ -106,6 +106,6 @@
       "netFlowUsdM": 0
     }
   ],
-  "totalUsdM": -20.6,
-  "updatedAt": "2026-12-11T23:01:56.440Z"
+  "totalUsdM": -17.9,
+  "updatedAt": "2026-12-12T00:01:54.237Z"
 }
