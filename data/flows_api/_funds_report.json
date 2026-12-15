@@ -11,7 +11,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1797292920"
+    "X-RateLimit-Reset": "1797296520"
    },
    "unknown_tickers": [
     "OBTC"
@@ -28,15 +28,17 @@
    "window_days": 30
   },
   "ETH": {
-   "changed": false,
-   "days": 19,
+   "changed": true,
+   "days": 20,
    "gap": false,
    "ok": true,
-   "partial": [],
+   "partial": [
+    "2026-12-14"
+   ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1797292980"
+    "X-RateLimit-Remaining": "58",
+    "X-RateLimit-Reset": "1797296520"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -46,7 +48,7 @@
    },
    "window": [
     "2026-11-16",
-    "2026-12-11"
+    "2026-12-14"
    ],
    "window_days": 30
   },
@@ -60,8 +62,8 @@
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "56",
-    "X-RateLimit-Reset": "1797292980"
+    "X-RateLimit-Remaining": "57",
+    "X-RateLimit-Reset": "1797296580"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -76,17 +78,18 @@
    "window_days": 30
   },
   "SOL": {
-   "changed": false,
-   "days": 19,
+   "changed": true,
+   "days": 20,
    "gap": false,
    "ok": true,
    "partial": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1797292980"
+    "X-RateLimit-Remaining": "59",
+    "X-RateLimit-Reset": "1797296580"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -96,7 +99,7 @@
    },
    "window": [
     "2026-11-16",
-    "2026-12-11"
+    "2026-12-14"
    ],
    "window_days": 30
   },
@@ -110,8 +113,8 @@
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "57",
-    "X-RateLimit-Reset": "1797292980"
+    "X-RateLimit-Remaining": "58",
+    "X-RateLimit-Reset": "1797296580"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -126,5 +129,5 @@
    "window_days": 30
   }
  },
- "run_at": "2026-12-15T00:01:57Z"
+ "run_at": "2026-12-15T01:01:56Z"
 }

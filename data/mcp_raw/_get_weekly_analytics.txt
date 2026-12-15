@@ -14,19 +14,19 @@
     {
       "symbol": "ETH",
       "asset": "ethereum",
-      "netFlowUsdM": 22.2,
+      "netFlowUsdM": 8.5,
       "tradingDays": 4,
-      "avgDailyUsdM": 5.5,
+      "avgDailyUsdM": 2.1,
       "positiveDays": 2,
-      "negativeDays": 1
+      "negativeDays": 2
     },
     {
       "symbol": "SOL",
       "asset": "solana",
-      "netFlowUsdM": -2.9,
+      "netFlowUsdM": -2.4,
       "tradingDays": 4,
-      "avgDailyUsdM": -0.7,
-      "positiveDays": 1,
+      "avgDailyUsdM": -0.6,
+      "positiveDays": 2,
       "negativeDays": 1
     },
     {
