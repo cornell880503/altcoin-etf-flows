@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-15",
+  "today": "2026-12-16",
   "referenceDate": "2026-12-14",
   "referenceIsToday": false,
   "assets": [
@@ -13,7 +13,7 @@
       "symbol": "ETH",
       "asset": "ethereum",
       "date": "2026-12-14",
-      "netFlowUsdM": -46.5
+      "netFlowUsdM": -46.4
     },
     {
       "symbol": "SOL",
@@ -25,7 +25,7 @@
       "symbol": "XRP",
       "asset": "xrp",
       "date": "2026-12-14",
-      "netFlowUsdM": -6.4
+      "netFlowUsdM": -5
     },
     {
       "symbol": "HYP",
@@ -106,6 +106,6 @@
       "netFlowUsdM": 0
     }
   ],
-  "totalUsdM": -340.6,
-  "updatedAt": "2026-12-15T23:01:46.712Z"
+  "totalUsdM": -339.2,
+  "updatedAt": "2026-12-16T00:03:06.142Z"
 }
