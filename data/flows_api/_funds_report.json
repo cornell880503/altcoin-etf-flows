@@ -1,7 +1,31 @@
 {
  "assets": {
   "BTC": {
-   "error": "TimeoutError: The read operation timed out"
+   "changed": false,
+   "days": 20,
+   "gap": false,
+   "ok": true,
+   "partial": [
+    "2026-12-15"
+   ],
+   "rate_limit": {
+    "X-RateLimit-Limit": "60",
+    "X-RateLimit-Remaining": "59",
+    "X-RateLimit-Reset": "1797469320"
+   },
+   "unknown_tickers": [
+    "OBTC"
+   ],
+   "vs_stored": {
+    "compared": 259,
+    "differ": 0,
+    "examples": []
+   },
+   "window": [
+    "2026-11-17",
+    "2026-12-15"
+   ],
+   "window_days": 30
   },
   "ETH": {
    "changed": false,
@@ -12,7 +36,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1797465780"
+    "X-RateLimit-Reset": "1797469320"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -37,7 +61,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "55",
-    "X-RateLimit-Reset": "1797465780"
+    "X-RateLimit-Reset": "1797469320"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -62,7 +86,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "57",
-    "X-RateLimit-Reset": "1797465780"
+    "X-RateLimit-Reset": "1797469320"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -87,7 +111,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "56",
-    "X-RateLimit-Reset": "1797465780"
+    "X-RateLimit-Reset": "1797469320"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -102,5 +126,5 @@
    "window_days": 30
   }
  },
- "run_at": "2026-12-17T00:01:44Z"
+ "run_at": "2026-12-17T01:01:44Z"
 }
