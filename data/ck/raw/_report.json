@@ -6,14 +6,14 @@
    "last": "2026-12-19",
    "ok": true,
    "rows": 52,
-   "secs": 0.9
+   "secs": 0.2
   },
   "basis": {
    "first": "2020-08-01",
    "last": "2026-12-11",
    "ok": true,
    "rows": 2319,
-   "secs": 10.7
+   "secs": 13.5
   },
   "bitfinex": {
    "complete": {
@@ -28,7 +28,7 @@
    "last": "2026-12-19",
    "ok": true,
    "rows": 2179,
-   "secs": 24.5,
+   "secs": 24.4,
    "stats_pages": 4
   },
   "cftc": {
@@ -36,25 +36,26 @@
    "last": "2026-12-16",
    "ok": true,
    "rows": 455,
-   "secs": 0.4
+   "secs": 0.5
   },
   "coinbase": {
-   "error": "HTTPError: HTTP Error 503: Service Unavailable",
-   "ok": false,
-   "secs": 18.2,
-   "trace": "^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 503: Service Unavailable\n"
+   "first": 1609459200,
+   "last": 1797703200,
+   "ok": true,
+   "rows": 52278,
+   "secs": 0.6
   },
   "deribit": {
    "first": "2026-10-29",
    "last": "2026-12-19",
    "ok": true,
    "rows": 52,
-   "secs": 0.8
+   "secs": 0.9
   },
   "fred": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "ok": false,
-   "secs": 8.1,
+   "secs": 10.2,
    "trace": "^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 403: Forbidden\n"
   },
   "funding": {
@@ -68,14 +69,14 @@
    "last": "2026-12-18",
    "ok": true,
    "rows": 2544,
-   "secs": 3.4
+   "secs": 2.9
   },
   "mstr": {
    "first": "1998-07-01",
    "last": "2026-12-19",
    "ok": true,
    "rows": 393,
-   "secs": 0.2
+   "secs": 0.4
   },
   "okx_lending": {
    "first": "2024-07-18",
@@ -89,15 +90,15 @@
    "last": "2026-12-19",
    "ok": true,
    "rows": 3308,
-   "secs": 3.4
+   "secs": 5.2
   },
   "usdc_usdt": {
    "first": "2018-12-15",
    "last": "2026-12-18",
    "ok": true,
    "rows": 2759,
-   "secs": 0.8
+   "secs": 1.5
   }
  },
- "run_at": "2026-12-19T17:02:51Z"
+ "run_at": "2026-12-19T18:01:51Z"
 }
