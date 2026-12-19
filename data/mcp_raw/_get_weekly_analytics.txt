@@ -5,18 +5,18 @@
     {
       "symbol": "BTC",
       "asset": "bitcoin",
-      "netFlowUsdM": -924.3,
+      "netFlowUsdM": -905.7,
       "tradingDays": 5,
-      "avgDailyUsdM": -184.9,
-      "positiveDays": 0,
-      "negativeDays": 5
+      "avgDailyUsdM": -181.1,
+      "positiveDays": 1,
+      "negativeDays": 4
     },
     {
       "symbol": "ETH",
       "asset": "ethereum",
-      "netFlowUsdM": 9.9,
+      "netFlowUsdM": 47.8,
       "tradingDays": 5,
-      "avgDailyUsdM": 2,
+      "avgDailyUsdM": 9.6,
       "positiveDays": 3,
       "negativeDays": 2
     },
@@ -60,7 +60,7 @@
       "symbol": "LINK",
       "asset": "link",
       "netFlowUsdM": 0,
-      "tradingDays": 4,
+      "tradingDays": 5,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -69,7 +69,7 @@
       "symbol": "AVAX",
       "asset": "avax",
       "netFlowUsdM": 0,
-      "tradingDays": 4,
+      "tradingDays": 5,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -78,7 +78,7 @@
       "symbol": "HBAR",
       "asset": "hbar",
       "netFlowUsdM": 0,
-      "tradingDays": 4,
+      "tradingDays": 5,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -87,7 +87,7 @@
       "symbol": "LTC",
       "asset": "ltc",
       "netFlowUsdM": 0.4,
-      "tradingDays": 4,
+      "tradingDays": 5,
       "avgDailyUsdM": 0.1,
       "positiveDays": 1,
       "negativeDays": 0
@@ -96,7 +96,7 @@
       "symbol": "BNB",
       "asset": "bnb",
       "netFlowUsdM": 0,
-      "tradingDays": 4,
+      "tradingDays": 5,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -123,8 +123,8 @@
       "symbol": "NEAR",
       "asset": "near",
       "netFlowUsdM": 0.7,
-      "tradingDays": 4,
-      "avgDailyUsdM": 0.2,
+      "tradingDays": 5,
+      "avgDailyUsdM": 0.1,
       "positiveDays": 1,
       "negativeDays": 1
     },
@@ -132,7 +132,7 @@
       "symbol": "TRX",
       "asset": "trx",
       "netFlowUsdM": 0,
-      "tradingDays": 4,
+      "tradingDays": 5,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -140,10 +140,10 @@
     {
       "symbol": "ZEC",
       "asset": "zec",
-      "netFlowUsdM": 0.2,
-      "tradingDays": 4,
-      "avgDailyUsdM": 0.1,
-      "positiveDays": 1,
+      "netFlowUsdM": 1.8,
+      "tradingDays": 5,
+      "avgDailyUsdM": 0.4,
+      "positiveDays": 2,
       "negativeDays": 3
     },
     {
