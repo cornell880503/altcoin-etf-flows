@@ -8,7 +8,10 @@
    "stored": 75
   },
   "BNB": {
-   "error": "The read operation timed out"
+   "first": "2026-09-04",
+   "last": "2026-12-17",
+   "new_rows": 20,
+   "stored": 75
   },
   "BTC": {
    "first": "2026-09-04",
@@ -95,5 +98,5 @@
    "stored": 73
   }
  },
- "run_at": "2026-12-19T04:04:22Z"
+ "run_at": "2026-12-19T05:02:46Z"
 }
