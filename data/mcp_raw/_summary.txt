@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-18",
+  "today": "2026-12-19",
   "referenceDate": "2026-12-17",
   "referenceIsToday": false,
   "assets": [
@@ -31,7 +31,7 @@
       "symbol": "HYP",
       "asset": "hyp",
       "date": "2026-12-17",
-      "netFlowUsdM": 1.8
+      "netFlowUsdM": 1.9
     },
     {
       "symbol": "DOGE",
@@ -106,6 +106,6 @@
       "netFlowUsdM": 0
     }
   ],
-  "totalUsdM": -34,
-  "updatedAt": "2026-12-18T23:01:52.128Z"
+  "totalUsdM": -33.9,
+  "updatedAt": "2026-12-19T00:02:21.340Z"
 }
