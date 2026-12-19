@@ -1,8 +1,8 @@
 {
- "run_at": "2026-12-19T11:02:38Z",
+ "run_at": "2026-12-19T12:02:32Z",
  "funds": {
   "XRPC": {
-   "bytes": 1717521,
+   "bytes": 1723799,
    "tables": [
     {
      "n_rows": 4,
@@ -41,14 +41,14 @@
        "Since Inception*"
       ],
       [
-       "Net asset value (NAV) returnAs of 12/17/2026",
-       "-57.00%",
+       "Net asset value (NAV) returnAs of 12/18/2026",
+       "-57.88%",
        "-25.59%",
        "43.04%",
-       "-58.30%",
+       "-57.77%",
        "-",
        "-",
-       "-66.72%"
+       "-67.40%"
       ]
      ]
     },
@@ -76,7 +76,7 @@
      ]
     },
     {
-     "n_rows": 1442,
+     "n_rows": 1449,
      "head": [
       [
        "Fund Name",
@@ -151,13 +151,13 @@
     }
    ],
    "from": "table",
-   "parsed": 276,
-   "stored": 276,
+   "parsed": 277,
+   "stored": 277,
    "first": "2025-11-12",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "LTCC": {
-   "bytes": 1716365,
+   "bytes": 1722638,
    "tables": [
     {
      "n_rows": 4,
@@ -196,14 +196,14 @@
        "Since Inception*"
       ],
       [
-       "Net asset value (NAV) returnAs of 12/17/2026",
-       "-45.75%",
+       "Net asset value (NAV) returnAs of 12/18/2026",
+       "-45.80%",
        "-21.97%",
        "58.10%",
-       "-45.83%",
+       "-43.72%",
        "-",
        "-",
-       "-59.44%"
+       "-59.48%"
       ]
      ]
     },
@@ -231,7 +231,7 @@
      ]
     },
     {
-     "n_rows": 1442,
+     "n_rows": 1449,
      "head": [
       [
        "Fund Name",
@@ -306,13 +306,13 @@
     }
    ],
    "from": "table",
-   "parsed": 288,
-   "stored": 288,
+   "parsed": 289,
+   "stored": 289,
    "first": "2025-10-27",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "HBR": {
-   "bytes": 1718996,
+   "bytes": 1725278,
    "tables": [
     {
      "n_rows": 4,
@@ -351,14 +351,14 @@
        "Since Inception*"
       ],
       [
-       "Net asset value (NAV) returnAs of 12/17/2026",
-       "-55.54%",
+       "Net asset value (NAV) returnAs of 12/18/2026",
+       "-55.82%",
        "-29.19%",
        "54.49%",
-       "-57.02%",
+       "-55.45%",
        "-",
        "-",
-       "-74.16%"
+       "-74.32%"
       ]
      ]
     },
@@ -386,7 +386,7 @@
      ]
     },
     {
-     "n_rows": 1442,
+     "n_rows": 1449,
      "head": [
       [
        "Fund Name",
@@ -461,13 +461,13 @@
     }
    ],
    "from": "table",
-   "parsed": 288,
-   "stored": 288,
+   "parsed": 289,
+   "stored": 289,
    "first": "2025-10-27",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "SOLC": {
-   "bytes": 1735061,
+   "bytes": 1741343,
    "tables": [
     {
      "n_rows": 4,
@@ -506,14 +506,14 @@
        "Since Inception*"
       ],
       [
-       "Net asset value (NAV) returnAs of 12/17/2026",
-       "-50.75%",
+       "Net asset value (NAV) returnAs of 12/18/2026",
+       "-51.13%",
        "-25.03%",
        "62.26%",
-       "-50.25%",
+       "-48.55%",
        "-",
        "-",
-       "-52.72%"
+       "-53.08%"
       ]
      ]
     },
@@ -541,7 +541,7 @@
      ]
     },
     {
-     "n_rows": 1442,
+     "n_rows": 1449,
      "head": [
       [
        "Fund Name",
@@ -616,13 +616,13 @@
     }
    ],
    "from": "table",
-   "parsed": 273,
-   "stored": 273,
+   "parsed": 274,
+   "stored": 274,
    "first": "2025-11-17",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "SUIS": {
-   "bytes": 1731499,
+   "bytes": 1737778,
    "tables": [
     {
      "n_rows": 4,
@@ -661,14 +661,14 @@
        "Since Inception*"
       ],
       [
-       "Net asset value (NAV) returnAs of 12/17/2026",
-       "-40.32%",
+       "Net asset value (NAV) returnAs of 12/18/2026",
+       "-39.48%",
        "-26.65%",
        "65.82%",
        "-",
        "-",
        "-",
-       "-40.32%"
+       "-39.48%"
       ]
      ]
     },
@@ -694,7 +694,7 @@
      ]
     },
     {
-     "n_rows": 1442,
+     "n_rows": 1449,
      "head": [
       [
        "Fund Name",
@@ -769,13 +769,13 @@
     }
    ],
    "from": "table",
-   "parsed": 212,
-   "stored": 212,
+   "parsed": 213,
+   "stored": 213,
    "first": "2026-02-17",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   },
   "TRXS": {
-   "bytes": 1728773,
+   "bytes": 1735045,
    "tables": [
     {
      "n_rows": 4,
@@ -814,14 +814,14 @@
        "Since Inception*"
       ],
       [
-       "Net asset value (NAV) returnAs of 12/17/2026",
-       "-16.80%",
+       "Net asset value (NAV) returnAs of 12/18/2026",
+       "-16.52%",
        "-11.36%",
        "-",
        "-",
        "-",
        "-",
-       "-16.80%"
+       "-16.52%"
       ]
      ]
     },
@@ -847,7 +847,7 @@
      ]
     },
     {
-     "n_rows": 1442,
+     "n_rows": 1449,
      "head": [
       [
        "Fund Name",
@@ -922,10 +922,10 @@
     }
    ],
    "from": "table",
-   "parsed": 72,
-   "stored": 72,
+   "parsed": 73,
+   "stored": 73,
    "first": "2026-09-08",
-   "last": "2026-12-17"
+   "last": "2026-12-18"
   }
  }
 }
