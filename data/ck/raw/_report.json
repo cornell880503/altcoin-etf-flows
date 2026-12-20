@@ -6,29 +6,29 @@
    "last": "2026-12-20",
    "ok": true,
    "rows": 53,
-   "secs": 0.9
+   "secs": 0.0
   },
   "basis": {
    "first": "2020-08-01",
    "last": "2026-12-11",
    "ok": true,
    "rows": 2319,
-   "secs": 13.4
+   "secs": 10.6
   },
   "bitfinex": {
    "complete": {
     "btcusd_long": "2026-12-20",
     "ethbtc_long": "2026-12-20",
-    "fusd_rate": "2026-12-19",
+    "fusd_rate": "2026-12-20",
     "fusd_used": "2026-12-20",
-    "fust_rate": "2026-12-19",
+    "fust_rate": "2026-12-20",
     "fust_used": "2026-12-20"
    },
    "first": "2021-01-01",
    "last": "2026-12-20",
    "ok": true,
    "rows": 2180,
-   "secs": 24.6,
+   "secs": 24.4,
    "stats_pages": 4
   },
   "cftc": {
@@ -36,26 +36,26 @@
    "last": "2026-12-16",
    "ok": true,
    "rows": 455,
-   "secs": 0.5
+   "secs": 0.4
   },
   "coinbase": {
    "first": 1609459200,
-   "last": 1797732000,
+   "last": 1797735600,
    "ok": true,
-   "rows": 52286,
-   "secs": 0.5
+   "rows": 52287,
+   "secs": 0.6
   },
   "deribit": {
    "first": "2026-10-29",
    "last": "2026-12-20",
    "ok": true,
    "rows": 53,
-   "secs": 0.9
+   "secs": 0.8
   },
   "fred": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
    "ok": false,
-   "secs": 9.1,
+   "secs": 10.2,
    "trace": "^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 403: Forbidden\n"
   },
   "funding": {
@@ -69,7 +69,7 @@
    "last": "2026-12-19",
    "ok": true,
    "rows": 2545,
-   "secs": 3.6
+   "secs": 3.0
   },
   "mstr": {
    "first": "1998-07-01",
@@ -83,22 +83,22 @@
    "last": "2026-12-19",
    "ok": true,
    "rows": 885,
-   "secs": 0.3
+   "secs": 0.2
   },
   "stablecoins": {
    "first": "2017-11-29",
    "last": "2026-12-20",
    "ok": true,
    "rows": 3309,
-   "secs": 3.3
+   "secs": 3.4
   },
   "usdc_usdt": {
    "first": "2018-12-15",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "ok": true,
-   "rows": 2759,
-   "secs": 1.2
+   "rows": 2760,
+   "secs": 0.9
   }
  },
- "run_at": "2026-12-20T02:02:00Z"
+ "run_at": "2026-12-20T03:02:00Z"
 }
