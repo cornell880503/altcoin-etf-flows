@@ -6,14 +6,14 @@
    "last": "2026-12-20",
    "ok": true,
    "rows": 53,
-   "secs": 0.9
+   "secs": 1.0
   },
   "basis": {
    "first": "2020-08-01",
    "last": "2026-12-11",
    "ok": true,
    "rows": 2319,
-   "secs": 13.8
+   "secs": 12.9
   },
   "bitfinex": {
    "complete": {
@@ -28,7 +28,7 @@
    "last": "2026-12-20",
    "ok": true,
    "rows": 2180,
-   "secs": 24.7,
+   "secs": 24.6,
    "stats_pages": 4
   },
   "cftc": {
@@ -36,7 +36,7 @@
    "last": "2026-12-16",
    "ok": true,
    "rows": 455,
-   "secs": 0.5
+   "secs": 0.6
   },
   "coinbase": {
    "first": 1609459200,
@@ -50,7 +50,7 @@
    "last": "2026-12-20",
    "ok": true,
    "rows": 53,
-   "secs": 0.9
+   "secs": 1.0
   },
   "fred": {
    "error": "HTTPError: HTTP Error 403: Forbidden",
@@ -69,14 +69,14 @@
    "last": "2026-12-19",
    "ok": true,
    "rows": 2545,
-   "secs": 2.7
+   "secs": 3.4
   },
   "mstr": {
    "first": "1998-07-01",
    "last": "2026-12-20",
    "ok": true,
    "rows": 394,
-   "secs": 0.2
+   "secs": 0.4
   },
   "okx_lending": {
    "first": "2024-07-18",
@@ -90,15 +90,15 @@
    "last": "2026-12-20",
    "ok": true,
    "rows": 3309,
-   "secs": 3.4
+   "secs": 5.3
   },
   "usdc_usdt": {
    "first": "2018-12-15",
    "last": "2026-12-19",
    "ok": true,
    "rows": 2760,
-   "secs": 1.1
+   "secs": 1.6
   }
  },
- "run_at": "2026-12-20T18:01:43Z"
+ "run_at": "2026-12-20T18:31:29Z"
 }
