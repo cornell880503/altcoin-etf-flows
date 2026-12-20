@@ -1,7 +1,32 @@
 {
  "assets": {
   "BTC": {
-   "skipped": "per-fund window from the API this run (data/flows_api/_funds_report.json)"
+   "CF-Cache-Status": "HIT",
+   "Content-Type": "text/html; charset=utf-8",
+   "Last-Modified": "Sun, 20 Dec 2026 04:02:43 GMT",
+   "Server": "cloudflare",
+   "X-Nextjs-Cache": "HIT",
+   "bytes": 1241359,
+   "dated_arrays": [
+    "days"
+   ],
+   "historical_mentions": 0,
+   "partial": [
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "sessions": 30,
+   "status": 200,
+   "total_mismatch": [],
+   "unknown_tickers": [
+    "OBTC"
+   ],
+   "url": "https://cryptoetf.today/en/bitcoin-etf-flows",
+   "used": "cols+daily",
+   "window": [
+    "2026-11-06",
+    "2026-12-18"
+   ]
   },
   "ETH": {
    "skipped": "per-fund window from the API this run (data/flows_api/_funds_report.json)"
