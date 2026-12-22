@@ -7,7 +7,7 @@
       "symbol": "BTC",
       "asset": "bitcoin",
       "date": "2026-12-21",
-      "netFlowUsdM": -100.8
+      "netFlowUsdM": -99.8
     },
     {
       "symbol": "ETH",
@@ -31,7 +31,7 @@
       "symbol": "HYP",
       "asset": "hyp",
       "date": "2026-12-21",
-      "netFlowUsdM": 0
+      "netFlowUsdM": 2.9
     },
     {
       "symbol": "DOGE",
@@ -115,6 +115,6 @@
       "netFlowUsdM": null
     }
   ],
-  "totalUsdM": -100.9,
-  "updatedAt": "2026-12-22T02:01:59.140Z"
+  "totalUsdM": -97,
+  "updatedAt": "2026-12-22T02:40:48.026Z"
 }
