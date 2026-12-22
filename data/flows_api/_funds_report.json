@@ -12,20 +12,26 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1797907260"
+    "X-RateLimit-Reset": "1797912180"
    },
    "unknown_tickers": [
     "OBTC"
    ],
    "vs_stored": {
-    "compared": 249,
-    "differ": 1,
+    "compared": 258,
+    "differ": 2,
     "examples": [
      [
       "2026-12-21",
-      "bitwise",
+      "grayscaleBtc",
       0.0,
-      1.0
+      8.7
+     ],
+     [
+      "2026-12-21",
+      "twentyOneShares",
+      0.0,
+      -23.5
      ]
     ]
    },
@@ -40,19 +46,24 @@
    "days": 20,
    "gap": false,
    "ok": true,
-   "partial": [
-    "2026-12-21"
-   ],
+   "partial": [],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1797907260"
+    "X-RateLimit-Reset": "1797912180"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 212,
-    "differ": 0,
-    "examples": []
+    "compared": 220,
+    "differ": 1,
+    "examples": [
+     [
+      "2026-12-21",
+      "fidelity",
+      0.0,
+      5.8
+     ]
+    ]
    },
    "window": [
     "2026-11-23",
@@ -61,33 +72,10 @@
    "window_days": 30
   },
   "HYPE": {
-   "changed": true,
-   "days": 21,
-   "gap": false,
-   "ok": true,
-   "partial": [
-    "2026-11-26",
-    "2026-12-21"
-   ],
-   "rate_limit": {
-    "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "55",
-    "X-RateLimit-Reset": "1797907260"
-   },
-   "unknown_tickers": [],
-   "vs_stored": {
-    "compared": 58,
-    "differ": 0,
-    "examples": []
-   },
-   "window": [
-    "2026-11-23",
-    "2026-12-21"
-   ],
-   "window_days": 30
+   "error": "TimeoutError: The read operation timed out"
   },
   "SOL": {
-   "changed": false,
+   "changed": true,
    "days": 20,
    "gap": false,
    "ok": true,
@@ -98,13 +86,20 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "57",
-    "X-RateLimit-Reset": "1797907260"
+    "X-RateLimit-Reset": "1797912180"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 172,
-    "differ": 0,
-    "examples": []
+    "compared": 177,
+    "differ": 1,
+    "examples": [
+     [
+      "2026-12-21",
+      "twentyOneShares",
+      0.0,
+      0.1
+     ]
+    ]
    },
    "window": [
     "2026-11-23",
@@ -113,31 +108,8 @@
    "window_days": 30
   },
   "XRP": {
-   "changed": true,
-   "days": 21,
-   "gap": false,
-   "ok": true,
-   "partial": [
-    "2026-11-26",
-    "2026-12-21"
-   ],
-   "rate_limit": {
-    "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "56",
-    "X-RateLimit-Reset": "1797907260"
-   },
-   "unknown_tickers": [],
-   "vs_stored": {
-    "compared": 97,
-    "differ": 0,
-    "examples": []
-   },
-   "window": [
-    "2026-11-23",
-    "2026-12-21"
-   ],
-   "window_days": 30
+   "error": "TimeoutError: The read operation timed out"
   }
  },
- "run_at": "2026-12-22T02:40:37Z"
+ "run_at": "2026-12-22T04:02:15Z"
 }
