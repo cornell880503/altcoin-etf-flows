@@ -6,14 +6,14 @@
    "last": "2026-12-22",
    "ok": true,
    "rows": 55,
-   "secs": 0.3
+   "secs": 0.8
   },
   "basis": {
    "first": "2020-08-01",
    "last": "2026-12-11",
    "ok": true,
    "rows": 2319,
-   "secs": 15.1
+   "secs": 11.7
   },
   "bitfinex": {
    "complete": {
@@ -57,7 +57,7 @@
    "last": "2026-12-21",
    "ok": true,
    "rows": 1996,
-   "secs": 3.8
+   "secs": 4.0
   },
   "funding": {
    "binance_est": {
@@ -77,7 +77,7 @@
    "last": "2026-12-22",
    "ok": true,
    "rows": 396,
-   "secs": 0.5
+   "secs": 0.3
   },
   "okx_lending": {
    "first": "2024-07-18",
@@ -91,15 +91,15 @@
    "last": "2026-12-22",
    "ok": true,
    "rows": 3311,
-   "secs": 3.5
+   "secs": 3.1
   },
   "usdc_usdt": {
    "first": "2018-12-15",
    "last": "2026-12-20",
    "ok": true,
    "rows": 2761,
-   "secs": 1.4
+   "secs": 1.6
   }
  },
- "run_at": "2026-12-22T02:01:51Z"
+ "run_at": "2026-12-22T02:09:59Z"
 }
