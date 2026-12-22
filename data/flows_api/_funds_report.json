@@ -1,7 +1,7 @@
 {
  "assets": {
   "BTC": {
-   "changed": true,
+   "changed": false,
    "days": 20,
    "gap": false,
    "ok": true,
@@ -12,22 +12,15 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1797919380"
+    "X-RateLimit-Reset": "1797922920"
    },
    "unknown_tickers": [
     "OBTC"
    ],
    "vs_stored": {
     "compared": 258,
-    "differ": 1,
-    "examples": [
-     [
-      "2026-12-21",
-      "blackrock",
-      0.0,
-      -102.0
-     ]
-    ]
+    "differ": 0,
+    "examples": []
    },
    "window": [
     "2026-11-23",
@@ -36,7 +29,7 @@
    "window_days": 30
   },
   "ETH": {
-   "changed": true,
+   "changed": false,
    "days": 20,
    "gap": false,
    "ok": true,
@@ -44,20 +37,13 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1797919380"
+    "X-RateLimit-Reset": "1797922920"
    },
    "unknown_tickers": [],
    "vs_stored": {
     "compared": 220,
-    "differ": 1,
-    "examples": [
-     [
-      "2026-12-21",
-      "blackrock",
-      0.0,
-      14.6
-     ]
-    ]
+    "differ": 0,
+    "examples": []
    },
    "window": [
     "2026-11-23",
@@ -75,8 +61,8 @@
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "55",
-    "X-RateLimit-Reset": "1797919380"
+    "X-RateLimit-Remaining": "58",
+    "X-RateLimit-Reset": "1797922980"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -91,22 +77,21 @@
    "window_days": 30
   },
   "SOL": {
-   "changed": false,
+   "changed": true,
    "days": 20,
    "gap": false,
    "ok": true,
    "partial": [
-    "2026-12-18",
     "2026-12-21"
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "57",
-    "X-RateLimit-Reset": "1797919380"
+    "X-RateLimit-Reset": "1797922920"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 177,
+    "compared": 178,
     "differ": 0,
     "examples": []
    },
@@ -126,8 +111,8 @@
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "56",
-    "X-RateLimit-Reset": "1797919380"
+    "X-RateLimit-Remaining": "59",
+    "X-RateLimit-Reset": "1797922980"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -142,5 +127,5 @@
    "window_days": 30
   }
  },
- "run_at": "2026-12-22T06:02:06Z"
+ "run_at": "2026-12-22T07:01:55Z"
 }
