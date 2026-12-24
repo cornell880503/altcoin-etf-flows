@@ -5,20 +5,20 @@
     {
       "symbol": "BTC",
       "asset": "bitcoin",
-      "netFlowUsdM": -320.2,
+      "netFlowUsdM": -261.5,
       "tradingDays": 4,
-      "avgDailyUsdM": -80.1,
-      "positiveDays": 1,
-      "negativeDays": 3
+      "avgDailyUsdM": -65.4,
+      "positiveDays": 2,
+      "negativeDays": 2
     },
     {
       "symbol": "ETH",
       "asset": "ethereum",
-      "netFlowUsdM": 37.1,
+      "netFlowUsdM": 23.4,
       "tradingDays": 4,
-      "avgDailyUsdM": 9.3,
+      "avgDailyUsdM": 5.8,
       "positiveDays": 2,
-      "negativeDays": 1
+      "negativeDays": 2
     },
     {
       "symbol": "SOL",
@@ -78,7 +78,7 @@
       "symbol": "HBAR",
       "asset": "hbar",
       "netFlowUsdM": 0,
-      "tradingDays": 3,
+      "tradingDays": 4,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -87,7 +87,7 @@
       "symbol": "LTC",
       "asset": "ltc",
       "netFlowUsdM": 0,
-      "tradingDays": 3,
+      "tradingDays": 4,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -96,7 +96,7 @@
       "symbol": "BNB",
       "asset": "bnb",
       "netFlowUsdM": 0,
-      "tradingDays": 3,
+      "tradingDays": 4,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -132,7 +132,7 @@
       "symbol": "TRX",
       "asset": "trx",
       "netFlowUsdM": 0,
-      "tradingDays": 3,
+      "tradingDays": 4,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -140,10 +140,10 @@
     {
       "symbol": "ZEC",
       "asset": "zec",
-      "netFlowUsdM": 1.6,
-      "tradingDays": 3,
-      "avgDailyUsdM": 0.5,
-      "positiveDays": 1,
+      "netFlowUsdM": 22,
+      "tradingDays": 4,
+      "avgDailyUsdM": 5.5,
+      "positiveDays": 2,
       "negativeDays": 0
     },
     {
