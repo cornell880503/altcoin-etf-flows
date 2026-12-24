@@ -6,14 +6,14 @@
    "last": "2026-12-24",
    "ok": true,
    "rows": 57,
-   "secs": 0.9
+   "secs": 0.7
   },
   "basis": {
    "first": "2020-08-01",
    "last": "2026-12-23",
    "ok": true,
    "rows": 2321,
-   "secs": 7.9
+   "secs": 5.5
   },
   "bitfinex": {
    "complete": {
@@ -28,7 +28,7 @@
    "last": "2026-12-24",
    "ok": true,
    "rows": 2184,
-   "secs": 24.6,
+   "secs": 24.4,
    "stats_pages": 4
   },
   "cftc": {
@@ -36,7 +36,7 @@
    "last": "2026-12-21",
    "ok": true,
    "rows": 456,
-   "secs": 1.0
+   "secs": 0.7
   },
   "coinbase": {
    "first": 1609459200,
@@ -50,14 +50,14 @@
    "last": "2026-12-24",
    "ok": true,
    "rows": 57,
-   "secs": 1.2
+   "secs": 1.0
   },
   "fred": {
    "first": "2019-01-02",
    "last": "2026-12-23",
    "ok": true,
    "rows": 1998,
-   "secs": 3.2
+   "secs": 3.4
   },
   "funding": {
    "binance_est": {
@@ -70,7 +70,7 @@
    "last": "2026-12-23",
    "ok": true,
    "rows": 2549,
-   "secs": 3.2
+   "secs": 3.0
   },
   "mstr": {
    "first": "1998-07-01",
@@ -98,8 +98,8 @@
    "last": "2026-12-23",
    "ok": true,
    "rows": 2764,
-   "secs": 1.1
+   "secs": 1.0
   }
  },
- "run_at": "2026-12-24T06:24:01Z"
+ "run_at": "2026-12-24T06:47:16Z"
 }
