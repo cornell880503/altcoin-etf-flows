@@ -2,140 +2,140 @@
   "prices": {
     "BTC": {
       "symbol": "BTCUSDT",
-      "price": 47183.91,
-      "priceChange": -185.16,
-      "priceChangePercent": -0.391,
-      "volume": 19143.3156,
-      "quoteVolume": 899604986.2467161
+      "price": 47150.69,
+      "priceChange": 142.58,
+      "priceChangePercent": 0.303,
+      "volume": 18750.50761,
+      "quoteVolume": 881063404.4501423
     },
     "ETH": {
       "symbol": "ETHUSDT",
-      "price": 1535.14,
-      "priceChange": 9.32,
-      "priceChangePercent": 0.611,
-      "volume": 299193.1385,
-      "quoteVolume": 453835100.567118
+      "price": 1529.53,
+      "priceChange": 12.83,
+      "priceChangePercent": 0.846,
+      "volume": 296689.6708,
+      "quoteVolume": 450127327.062017
     },
     "SOL": {
       "symbol": "SOLUSDT",
-      "price": 59.17,
-      "priceChange": 0.23,
-      "priceChangePercent": 0.39,
-      "volume": 2825326.041,
-      "quoteVolume": 166450093.87326
+      "price": 59.09,
+      "priceChange": 0.79,
+      "priceChangePercent": 1.355,
+      "volume": 2790534.701,
+      "quoteVolume": 164457836.14288
     },
     "XRP": {
       "symbol": "XRPUSDT",
-      "price": 0.7767,
-      "priceChange": 0.0093,
-      "priceChangePercent": 1.212,
-      "volume": 102115595.6,
-      "quoteVolume": 78386254.66677
+      "price": 0.7797,
+      "priceChange": 0.0178,
+      "priceChangePercent": 2.336,
+      "volume": 105416186.7,
+      "quoteVolume": 81018014.25444
     },
     "HYP": {
       "symbol": "HYPEUSDT",
-      "price": 68.2,
-      "priceChange": 1.55,
-      "priceChangePercent": 2.326,
-      "volume": 668168.319,
-      "quoteVolume": 45355675.39539
+      "price": 68.3,
+      "priceChange": 2.08,
+      "priceChangePercent": 3.141,
+      "volume": 662025.529,
+      "quoteVolume": 44958831.27881
     },
     "DOGE": {
       "symbol": "DOGEUSDT",
-      "price": 0.04992,
-      "priceChange": 0.0002,
-      "priceChangePercent": 0.402,
-      "volume": 494541538,
-      "quoteVolume": 24393480.14493
+      "price": 0.04998,
+      "priceChange": 0.00066,
+      "priceChangePercent": 1.338,
+      "volume": 487035777,
+      "quoteVolume": 24027056.86477
     },
     "LINK": {
       "symbol": "LINKUSDT",
-      "price": 7.789,
-      "priceChange": 0.096,
-      "priceChangePercent": 1.248,
-      "volume": 960508.65,
-      "quoteVolume": 7374829.34154
+      "price": 7.746,
+      "priceChange": 0.095,
+      "priceChangePercent": 1.242,
+      "volume": 935272.91,
+      "quoteVolume": 7183912.45604
     },
     "AVAX": {
       "symbol": "AVAXUSDT",
-      "price": 5.849,
-      "priceChange": 0.116,
-      "priceChangePercent": 2.023,
-      "volume": 1104873.98,
-      "quoteVolume": 6325539.08688
+      "price": 5.826,
+      "priceChange": 0.148,
+      "priceChangePercent": 2.607,
+      "volume": 1050485.16,
+      "quoteVolume": 6019996.568
     },
     "HBAR": {
       "symbol": "HBARUSDT",
-      "price": 0.04569,
-      "priceChange": -0.00002,
-      "priceChangePercent": -0.044,
-      "volume": 93258150,
-      "quoteVolume": 4208261.39802
+      "price": 0.04542,
+      "priceChange": 0.00005,
+      "priceChangePercent": 0.11,
+      "volume": 93360953,
+      "quoteVolume": 4212993.5313
     },
     "LTC": {
       "symbol": "LTCUSDT",
-      "price": 42.14,
-      "priceChange": 0.25,
-      "priceChangePercent": 0.597,
-      "volume": 243746.913,
-      "quoteVolume": 10236318.25932
+      "price": 42.16,
+      "priceChange": 0.69,
+      "priceChangePercent": 1.664,
+      "volume": 240127.836,
+      "quoteVolume": 10089549.48549
     },
     "BNB": {
       "symbol": "BNBUSDT",
-      "price": 454.1,
-      "priceChange": 2.6,
-      "priceChangePercent": 0.576,
-      "volume": 80307.989,
-      "quoteVolume": 36233708.7255
+      "price": 453.4,
+      "priceChange": 5,
+      "priceChangePercent": 1.115,
+      "volume": 75922.521,
+      "quoteVolume": 34267868.2169
     },
     "DOT": {
       "symbol": "DOTUSDT",
-      "price": 0.556,
-      "priceChange": 0.012,
-      "priceChangePercent": 2.206,
-      "volume": 2984147.87,
-      "quoteVolume": 1633976.07577
+      "price": 0.557,
+      "priceChange": 0.018,
+      "priceChangePercent": 3.34,
+      "volume": 2958379.61,
+      "quoteVolume": 1621322.97413
     },
     "SUI": {
       "symbol": "SUIUSDT",
-      "price": 0.5708,
-      "priceChange": 0.0086,
-      "priceChangePercent": 1.53,
-      "volume": 24202890.3,
-      "quoteVolume": 13644326.06542
+      "price": 0.5701,
+      "priceChange": 0.0129,
+      "priceChangePercent": 2.315,
+      "volume": 23311593.2,
+      "quoteVolume": 13150429.5182
     },
     "NEAR": {
       "symbol": "NEARUSDT",
       "price": 2.197,
-      "priceChange": 0.024,
-      "priceChangePercent": 1.104,
-      "volume": 12661985,
-      "quoteVolume": 27512639.1281
+      "priceChange": 0.042,
+      "priceChangePercent": 1.949,
+      "volume": 12156275,
+      "quoteVolume": 26427609.8694
     },
     "TRX": {
       "symbol": "TRXUSDT",
-      "price": 0.2852,
-      "priceChange": 0.0014,
-      "priceChangePercent": 0.493,
-      "volume": 83502594,
-      "quoteVolume": 23693525.69639
+      "price": 0.2854,
+      "priceChange": 0.0015,
+      "priceChangePercent": 0.528,
+      "volume": 82272098.9,
+      "quoteVolume": 23345408.5582
     },
     "ZEC": {
       "symbol": "ZECUSDT",
-      "price": 703.6,
-      "priceChange": -28.1,
-      "priceChangePercent": -3.84,
-      "volume": 212407.759,
-      "quoteVolume": 151492090.5423
+      "price": 704.6,
+      "priceChange": -15,
+      "priceChangePercent": -2.084,
+      "volume": 206541.153,
+      "quoteVolume": 147217075.4252
     },
     "INJ": {
       "symbol": "INJUSDT",
-      "price": 4.978,
-      "priceChange": 0.064,
-      "priceChangePercent": 1.302,
-      "volume": 1097323.93,
-      "quoteVolume": 5422832.55763
+      "price": 4.983,
+      "priceChange": 0.119,
+      "priceChangePercent": 2.447,
+      "volume": 1067145.4,
+      "quoteVolume": 5277086.76929
     }
   },
-  "updatedAt": "2026-12-24T03:01:47.618Z"
+  "updatedAt": "2026-12-24T04:02:06.469Z"
 }
