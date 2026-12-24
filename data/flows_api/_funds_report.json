@@ -1,7 +1,7 @@
 {
  "assets": {
   "BTC": {
-   "changed": true,
+   "changed": false,
    "days": 21,
    "gap": false,
    "ok": true,
@@ -12,40 +12,15 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1798084980"
+    "X-RateLimit-Reset": "1798088520"
    },
    "unknown_tickers": [
     "OBTC"
    ],
    "vs_stored": {
     "compared": 271,
-    "differ": 4,
-    "examples": [
-     [
-      "2026-12-23",
-      "grayscale",
-      0.0,
-      -39.2
-     ],
-     [
-      "2026-12-23",
-      "bitwise",
-      0.0,
-      3.3
-     ],
-     [
-      "2026-12-23",
-      "invesco",
-      0.0,
-      -4.7
-     ],
-     [
-      "2026-12-23",
-      "grayscaleBtc",
-      0.0,
-      5.2
-     ]
-    ]
+    "differ": 0,
+    "examples": []
    },
    "window": [
     "2026-11-24",
@@ -54,7 +29,7 @@
    "window_days": 30
   },
   "ETH": {
-   "changed": true,
+   "changed": false,
    "days": 21,
    "gap": false,
    "ok": true,
@@ -62,7 +37,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1798084980"
+    "X-RateLimit-Reset": "1798088520"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -77,7 +52,7 @@
    "window_days": 30
   },
   "HYPE": {
-   "changed": true,
+   "changed": false,
    "days": 22,
    "gap": false,
    "ok": true,
@@ -87,11 +62,11 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "55",
-    "X-RateLimit-Reset": "1798084980"
+    "X-RateLimit-Reset": "1798088520"
    },
    "unknown_tickers": [],
    "vs_stored": {
-    "compared": 61,
+    "compared": 64,
     "differ": 0,
     "examples": []
    },
@@ -102,7 +77,7 @@
    "window_days": 30
   },
   "SOL": {
-   "changed": true,
+   "changed": false,
    "days": 21,
    "gap": false,
    "ok": true,
@@ -113,7 +88,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "57",
-    "X-RateLimit-Reset": "1798084980"
+    "X-RateLimit-Reset": "1798088520"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -128,7 +103,7 @@
    "window_days": 30
   },
   "XRP": {
-   "changed": true,
+   "changed": false,
    "days": 22,
    "gap": false,
    "ok": true,
@@ -138,7 +113,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "56",
-    "X-RateLimit-Reset": "1798084980"
+    "X-RateLimit-Reset": "1798088520"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -153,5 +128,5 @@
    "window_days": 30
   }
  },
- "run_at": "2026-12-24T04:01:59Z"
+ "run_at": "2026-12-24T05:01:45Z"
 }
