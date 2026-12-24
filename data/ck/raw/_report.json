@@ -13,7 +13,7 @@
    "last": "2026-12-23",
    "ok": true,
    "rows": 2321,
-   "secs": 5.7
+   "secs": 8.2
   },
   "bitfinex": {
    "complete": {
@@ -28,7 +28,7 @@
    "last": "2026-12-24",
    "ok": true,
    "rows": 2184,
-   "secs": 24.5,
+   "secs": 24.4,
    "stats_pages": 4
   },
   "cftc": {
@@ -36,28 +36,27 @@
    "last": "2026-12-21",
    "ok": true,
    "rows": 456,
-   "secs": 1.0
+   "secs": 0.3
   },
   "coinbase": {
    "first": 1609459200,
-   "last": 1798102800,
+   "last": 1798106400,
    "ok": true,
-   "rows": 52389,
-   "secs": 0.7
+   "rows": 52390,
+   "secs": 0.6
   },
   "deribit": {
-   "first": "2026-10-29",
-   "last": "2026-12-24",
-   "ok": true,
-   "rows": 57,
-   "secs": 1.0
+   "error": "HTTPError: HTTP Error 400: Bad Request",
+   "ok": false,
+   "secs": 0.2,
+   "trace": "^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 400: Bad Request\n"
   },
   "fred": {
    "first": "2019-01-02",
    "last": "2026-12-23",
    "ok": true,
    "rows": 1998,
-   "secs": 3.2
+   "secs": 4.0
   },
   "funding": {
    "binance_est": {
@@ -70,36 +69,36 @@
    "last": "2026-12-23",
    "ok": true,
    "rows": 2549,
-   "secs": 2.6
+   "secs": 2.9
   },
   "mstr": {
    "first": "1998-07-01",
    "last": "2026-12-24",
    "ok": true,
    "rows": 398,
-   "secs": 0.5
+   "secs": 0.3
   },
   "okx_lending": {
    "first": "2024-07-18",
    "last": "2026-12-23",
    "ok": true,
    "rows": 889,
-   "secs": 0.2
+   "secs": 0.3
   },
   "stablecoins": {
    "first": "2017-11-29",
    "last": "2026-12-24",
    "ok": true,
    "rows": 3313,
-   "secs": 3.3
+   "secs": 3.4
   },
   "usdc_usdt": {
    "first": "2018-12-15",
    "last": "2026-12-23",
    "ok": true,
    "rows": 2764,
-   "secs": 1.3
+   "secs": 2.0
   }
  },
- "run_at": "2026-12-24T09:00:13Z"
+ "run_at": "2026-12-24T10:02:12Z"
 }
