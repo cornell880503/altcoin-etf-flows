@@ -71,6 +71,23 @@ in 6, a month later in 2, and 4 fell more than 10 % further first, so it is said
 weeks more often than not and no proof of a low; and while the longs are still rising (2 % or more in 7 days) the
 months ahead have been weaker than when they are flat (30 days later 46 % up against 58 %): these traders buy early.
 
+The sell side of the book (CoinKarma's "BTC 10% Orderbook DIF", their posts of 2026-12-20 and 2026-12-25; added
+2026-12-25): bids minus asks within 10 % of the price in BTC at the hour's end, the same two numbers the estimate
+above takes the ratio of. A line in every report with their lines at +-1,000, and one episode: it starts with the
+difference at -1,000 BTC or lower two hours running ("賣方掛單偏重"; -1,000 is the red on their chart), gives one
+more notice each time CoinKarma's BTC LIQ reaches a level it had not reached in the episode (-1, and -2, their
+Caution: a published table that describes an hour of the episode, or our estimate two hours running), and ends
+with the difference above -500 two hours running. What such a reading has meant is quoted from
+research/dif_sell_backtest.json. Our own series is eight weeks old (two episodes), so the history is CoinKarma's
+published BTC LIQ, the same book as a ratio (-1: bids 0.52 of asks; -2: 0.37). A ratio is a difference in BTC only
+at a given depth: with 3,300 BTC of bids and asks (the episodes of 2026-12-07 and 12-09) -1 is -1,000 BTC and -2 is
+-1,500; with 4,100 (the median of December) -1,000 BTC is only -0.5 and -1 is -1,300. So the first notice says
+which level the ratio is at, and says so when that is above -1, where the history shows nothing. While the ETFs'
+30-day flow was negative, the first table of a spell at -1 or lower (20 cases) was followed by a higher price 24
+hours later in 4 and 72 hours later in 5 (all tables of those periods: 48 % and 45 %), and at -2 or lower (7 cases)
+in none after 72 hours or 7 days. While the flow was positive the same readings were common and meant little (52
+cases, 7 days later 52 % up), so then there is the line and no notice.
+
 Usage: liq_watch.py [--table-wait]   (--table-wait: at a table hour, exit 3 instead of reporting while the
 table due this hour has not been read yet and it is less than 25 minutes past the hour; the collector then
 tries again in three minutes)."""
@@ -103,6 +120,9 @@ ANCHOR = 0.5  # the share of the latest table's residual carried forward
 TABLE_WAIT_MIN = 25  # --table-wait: how long after a table hour the table is waited for
 ETF_HIST = os.path.join(ROOT, "research", "etf_flow_backtest.json")
 BFX_HIST = os.path.join(ROOT, "research", "bfx_whale_backtest.json")
+DIF_HIST = os.path.join(ROOT, "research", "dif_sell_backtest.json")
+DIF_ON, DIF_OFF = -1000.0, -500.0  # the BTC order-book difference (BTC): sell-heavy at CoinKarma's red line, over above half of it
+LIQ_L1, LIQ_L2 = -1.0, -2.0  # CoinKarma's BTC LIQ at about that line and at their Caution: the levels the sell side's history is quoted for
 
 
 def tw(h):
@@ -159,6 +179,28 @@ def book(rows, h):
     if not r:
         return None
     return r.get("mid_last") or r.get("mid"), r.get("bidn10_last") or r.get("bidn10"), r.get("askn10_last") or r.get("askn10")
+
+
+def dif_btc(rows, h):
+    """(bids - asks, bids, asks) of the BTC book within 10 % at the end of hour h, in BTC: CoinKarma's "10% Orderbook
+    DIF" (the hour's mean where there is no last sample). None without data."""
+    r = rows.get(h, {}).get("BTC")
+    if not r:
+        return None
+    bq, aq = r.get("bidq10_last") or r.get("bidq10"), r.get("askq10_last") or r.get("askq10")
+    return (bq - aq, bq, aq) if bq and aq else None
+
+
+def dif_step(on, d, d1):
+    """The sell-heavy flag after an hour with the difference d (d1: the hour before): (flag, "on" | "off" | None).
+    On at DIF_ON or lower two hours running, off above DIF_OFF two hours running; an hour without data changes nothing."""
+    if d is None or d1 is None:
+        return on, None
+    if not on and d <= DIF_ON and d1 <= DIF_ON:
+        return True, "on"
+    if on and d > DIF_OFF and d1 > DIF_OFF:
+        return False, "off"
+    return on, None
 
 
 def fit(rows, P, fx, key, upto=None):
@@ -348,6 +390,137 @@ def etf_event(prev_zone, ev, pub_ov, H):
     return txt + (f"；{t}" if t else "")
 
 
+# ---------------------------------------------------------------- the sell side of the BTC book
+def dif_hist():
+    """The sell-side backtest's numbers for the texts (research/dif_sell_backtest.json, "proxy"), {} if it is missing."""
+    try:
+        return json.load(open(DIF_HIST)).get("proxy") or {}
+    except (OSError, ValueError):
+        return {}
+
+
+def up_word(up, n):
+    return "全部下跌" if up == 0 else "全部上漲" if up == n else f" {up} 次上漲"
+
+
+def dif_odds(DH, lv, hs=("72h",)):
+    """'過去 20 次，72 小時後 5 次上漲（中位數 -2.1%）': what followed CoinKarma's BTC LIQ at level lv ("l1": LIQ_L1 or
+    lower, "l2": LIQ_L2 or lower; the first table of each spell) while the ETFs' 30-day flow was negative. '' without
+    the backtest."""
+    s = ((DH or {}).get("out") or {}).get(lv) or {}
+    names = {"24h": "24 小時後", "72h": "72 小時後", "7d": "7 天後"}
+    parts = [f"{names[h]}{up_word(s[h]['up'], s[h]['n'])}（" + (f"{s[h]['n']} 次有結果，" if s[h]["n"] != s.get("n") else "") + f"中位數 {s[h]['median']:+.1%}）"
+             for h in hs if h in s and s[h].get("n")]
+    return f"過去 {s['n']} 次，" + "、".join(parts) if s.get("n") and parts else ""
+
+
+def liq_level(obs, since):
+    """How far CoinKarma's BTC LIQ is on the sell side during an episode that began at hour `since`: (2, words) at
+    LIQ_L2 or lower, (1, words) at LIQ_L1 or lower, else (0, None). A level counts on a published table that
+    describes an hour of the episode, or on our estimate two hours running (its error is 0.4-0.7)."""
+    e, e1, pv = obs.get("e"), obs.get("e1"), obs.get("pub_btc_v")
+    pub = pv if pv is not None and np.isfinite(pv) and since is not None and obs["table"] - 1 >= since else None
+    for lv, L, note in ((2, LIQ_L2, "他們的 Caution"), (1, LIQ_L1, "")):
+        if pub is not None and pub <= L:
+            return lv, f"CoinKarma 公布 BTC LIQ {pub:.2f}（≤ −{-L:g}" + (f"，{note}" if note else "") + "）"
+        if e is not None and e1 is not None and e <= L and e1 <= L:
+            return lv, f"即時估計 BTC LIQ 連續 {CONFIRM_H} 小時 ≤ −{-L:g}（{e:.2f}" + (f"；−{-L:g} 是{note}" if note else "") + "）"
+    return 0, None
+
+
+def dif_decide(prev, obs):
+    """The sell side of the BTC book after this hour: (state fields, notices). obs: dif / dif1 (the order-book
+    difference at the end of this hour and the one before, BTC), dif_b / dif_a (this hour's bids and asks), e / e1,
+    table, pub_btc_v, hour, px, etf, dif_hist. One episode: on (dif_step); a notice each time CoinKarma's BTC LIQ
+    reaches a level it had not reached in this episode (liq_level: -1, where the history starts to differ, and -2,
+    their Caution); off. Nothing is said while the ETFs' 30-day flow is net inflow; if it turns negative during an
+    episode the first notice comes then."""
+    d, d1, hb = obs.get("dif"), obs.get("dif1"), obs["hour"]
+    was = bool(prev.get("dif_sell"))
+    on, what = dif_step(was, d, d1)
+    since, low, px0 = (prev.get("dif_since"), prev.get("dif_min"), prev.get("dif_px")) if was else (None, None, None)
+    told, lv0 = was and bool(prev.get("dif_told")), int(prev.get("dif_lv") or 0) if was else 0
+    if what == "on":
+        since, low, px0 = hb - 1, min(d, d1), obs.get("px")
+    elif on and d is not None:
+        low = d if low is None else min(low, d)
+    lv, lv_why = liq_level(obs, since) if on else (0, None)
+    quiet = bool(obs.get("etf")) and obs["etf"]["zone"] == "in"
+    DH, e = obs.get("dif_hist") or {}, obs.get("e")
+    hist = {1: dif_odds(DH, "l1"), 2: dif_odds(DH, "l2", ("72h", "7d"))}
+    out = []
+    if on and not told and not quiet and d is not None:  # the first notice of the episode, with the level it starts at
+        told, lv0 = True, lv
+        b, a = obs.get("dif_b"), obs.get("dif_a")
+        book_txt = f"{d:+,.0f}" + (f"；買單 {b:,.0f}／賣單 {a:,.0f} BTC，{b / a:.2f} 倍" if b and a else "")
+        if what == "on":
+            txt = f"BTC ±10% 掛單差連續 {CONFIRM_H} 小時 ≤ −{-DIF_ON:,.0f} BTC（{book_txt}）：賣方掛單偏重"
+        else:  # an episode that began while the ETFs' flow was net inflow: said now that it is not
+            txt = "ETF 30 天不再是淨流入，而 BTC ±10% 掛單差" + (f"從 {tw(since)} 起" if since is not None else "") + f"賣方偏重（現在 {book_txt}）"
+        if lv:
+            txt += f"；{lv_why}" + (f"，ETF 淨流出期間到這個水位{hist[lv]}" if hist[lv] else "")
+        elif e is not None:
+            txt += f"；但以買賣比換算，CoinKarma 的 BTC LIQ 只有約 {e:.1f}，還沒到歷史上之後明顯偏弱的水位（≤ −{-LIQ_L1:g}）"
+        out.append(txt)
+    elif on and told and lv > lv0 and not quiet:  # deeper than this episode has been
+        lv0 = lv
+        out.append(f"賣方掛單加深：{lv_why}" + (f"，掛單差 {d:+,.0f} BTC" if d is not None else "")
+                   + (f"；ETF 淨流出期間到這個水位{hist[lv]}" if hist[lv] else ""))
+    elif what == "off":
+        if told:
+            chg = f"；期間 BTC {obs['px'] / px0 - 1:+.1%}" if px0 and obs.get("px") else ""
+            span = f"{tw(since)} 起約 {hb - 1 - since} 小時，" if since is not None else ""
+            out.append(f"BTC ±10% 掛單差回到 −{-DIF_OFF:,.0f} BTC 以上（連續 {CONFIRM_H} 小時，現在 {d:+,.0f}）：賣方偏重結束（{span}" + (f"最低 {low:+,.0f}" if low is not None else "") + f"{chg}）")
+        since = low = px0 = None
+        told, lv0 = False, 0
+    return ({"dif": None if d is None else round(d), "dif_sell": on, "dif_since": since, "dif_min": None if low is None else round(low),
+             "dif_px": px0, "dif_told": told, "dif_lv": lv0}, out)
+
+
+def dif_texts(state, dq, hb, e_now, DH):
+    """The sell side's words for the report: (the line, the verdict's sentences, the clause of the brief). dq: {hour:
+    dif_btc() or None} for the last 24 hours; state: after decide()."""
+    if not dq.get(hb):
+        return None, [], ""
+    d_now, bq, aq = dq[hb]
+    sell, told, lv = bool(state.get("dif_sell")), bool(state.get("dif_told")), int(state.get("dif_lv") or 0)
+    since_txt = f"{tw(state['dif_since'])} 起，" if state.get("dif_since") is not None else ""
+    low_txt = f"最低 {state['dif_min']:+,.0f}" if state.get("dif_min") is not None else f"現在 {d_now:+,.0f}"
+    d_txt = "、".join(f"{tw(h)[-5:]} {dq[h][0]:+,.0f}" if dq.get(h) else f"{tw(h)[-5:]} —" for h in range(hb - 2, hb + 1))
+    d24 = [x[0] for x in dq.values() if x]
+    lv_L = LIQ_L2 if lv == 2 else LIQ_L1
+    if sell and told:
+        d_state = (f"賣方偏重中（{since_txt}{low_txt}" + (f"，CoinKarma 的 BTC LIQ 已到 −{-lv_L:g}" if lv else "")
+                   + f"）；回到 −{-DIF_OFF:,.0f} 以上連續 {CONFIRM_H} 小時才解除")
+    elif sell:
+        d_state = f"≤ −{-DIF_ON:,.0f}（{since_txt}賣方偏重），但 ETF 30 天是淨流入，歷史上這時參考性很低，不發通知"
+    elif d_now <= DIF_ON:
+        d_state = f"≤ −{-DIF_ON:,.0f} 第 1 小時（連續 {CONFIRM_H} 小時才算賣方偏重）"
+    elif d_now >= -DIF_ON:
+        d_state = f"≥ +{-DIF_ON:,.0f}，買方偏重"
+    else:
+        d_state = f"在 ±{-DIF_ON:,.0f} 之間"
+    line = (f"掛單差（CoinKarma 的 BTC 10% Orderbook DIF，同算法；我們的 Binance 現貨 ±10% 買單減賣單，小時末）：{d_txt} BTC"
+            f"（買單 {bq:,.0f}／賣單 {aq:,.0f} BTC，{bq / aq:.2f} 倍；24 小時 {min(d24):+,.0f}～{max(d24):+,.0f}）；CoinKarma 的線 ±{-DIF_ON:,.0f}：{d_state}。")
+    why = []
+    if sell and told:  # the history of the deepest level CoinKarma's BTC LIQ has reached in this episode
+        base = (DH.get("out") or {}).get("base") or {}
+        base_txt = ("；同期所有時點 24 小時／72 小時／7 天後上漲的比例是 " + "／".join(f"{base[h]['up'] / base[h]['n']:.0%}" for h in ("24h", "72h", "7d"))
+                    if all(h in base and base[h].get("n") for h in ("24h", "72h", "7d")) else "")
+        o1, o2 = dif_odds(DH, "l1", ("24h", "72h", "7d")), dif_odds(DH, "l2", ("72h", "7d"))
+        s_txt = f"賣方掛單偏重（掛單差 {d_now:+,.0f} BTC，{since_txt}{low_txt}）"
+        if lv == 2:
+            why.append(s_txt + f"，CoinKarma 的 BTC LIQ 已到 ≤ −{-LIQ_L2:g}（他們的 Caution）" + (f"：ETF 淨流出期間到這個水位，{o2}{base_txt}。" if o2 else "。"))
+        elif lv == 1:
+            why.append(s_txt + f"，CoinKarma 的 BTC LIQ 已到 ≤ −{-LIQ_L1:g}" + (f"：ETF 淨流出期間到這個水位，{o1}{base_txt}。" if o1 else "。")
+                       + (f"到 ≤ −{-LIQ_L2:g}（他們的 Caution），{o2}。" if o2 else ""))
+        else:
+            why.append(s_txt + (f"，但以買賣比換算，CoinKarma 的 BTC LIQ 只有約 {e_now:.1f}" if e_now is not None else "")
+                       + (f"：歷史上到 ≤ −{-LIQ_L1:g} 之後才明顯偏弱（ETF 淨流出期間{o1}{base_txt}）。" if o1 else "。"))
+        why.append("（我們自己的掛單差只有 10/31 起的資料，以上用 CoinKarma 公布的 BTC LIQ 換算：同一份訂單簿的買賣比。）")
+    return line, why, f"、BTC 掛單差 {d_now:+,.0f} BTC" + ("（賣方偏重）" if sell and told else "")
+
+
 # ---------------------------------------------------------------- the hourly state
 def decide(prev, obs):
     """The state after this hour from the saved one; (state, events). obs: table (update hour of the latest table),
@@ -410,6 +583,14 @@ def decide(prev, obs):
                           + ("（公布）" if fresh else "（即時估計）"))
         if ev and prev.get("etf_zone") and ev["zone"] != prev["etf_zone"]:  # a state from before 2026-11-14 has no zone: set silently
             events.append(etf_event(prev["etf_zone"], ev, pub_ov, obs.get("etf_hist")))
+    try:  # the sell side of the BTC book (a state from before 2026-12-25 has no flag: off)
+        dif_state, dif_events = dif_decide(prev, obs)
+    except Exception as exc:  # noqa: BLE001  (a fault in the part added 2026-12-25 must not take the hourly report down: keep its state as it was)
+        print(f"dif_decide failed: {type(exc).__name__}: {exc}", file=sys.stderr)
+        dif_state, dif_events = {k: prev.get(k) for k in ("dif", "dif_sell", "dif_since", "dif_min", "dif_px", "dif_told", "dif_lv")}, []
+    state.update(dif_state)
+    if prev:
+        events.extend(dif_events)
     bw = obs.get("bfx")  # the Bitfinex event: once per episode, and only while it is fresh (today's or yesterday's)
     state["bfx_evt"] = bw["event"] if bw and bw.get("event") else prev.get("bfx_evt")
     if bw and bw.get("event") and bw["event_age"] <= 1 and bw["event"] != prev.get("bfx_evt"):
@@ -531,6 +712,8 @@ def main():
     e_now, e_prev = e[hb], e[hb - 1]
     t_now, t_prev = t[hb], t[hb - 1]
     bk = book(rows, hb)
+    dq = {h: dif_btc(rows, h) for h in range(hb - 23, hb + 1)}  # the BTC order-book difference, the last 24 hours
+    d_now, d_prev = (dq[hb] or (None,))[0], (dq[hb - 1] or (None,))[0]
     # other venues: the latest hour's ratios against the hour before
     hv = max(h for h, d in L.items() if "okx:BTC" in d)
     venues = []
@@ -552,7 +735,9 @@ def main():
     H = etf_hist()
     sp = price_stop(ev, closes, hc, px)
     bw, BH = bfx_view(now), bfx_hist()
-    obs = {"table": U, "hour": hb, "pub_btc": st["btc_liq"], "pub_btc_v": v["btc_liq"], "pub_overall": st["overall_liq"],
+    DH = dif_hist()
+    obs = {"dif": d_now, "dif1": d_prev, "dif_b": dq[hb][1] if dq[hb] else None, "dif_a": dq[hb][2] if dq[hb] else None, "dif_hist": DH,
+           "table": U, "hour": hb, "pub_btc": st["btc_liq"], "pub_btc_v": v["btc_liq"], "pub_overall": st["overall_liq"],
            "pub_tot": st["overall_liquidity_btc"], "e": e_now, "e1": e_prev, "t": t_now, "t1": t_prev, "etf": ev, "etf_hist": H, "stop": sp, "px": px,
            "bfx": bw, "bfx_hist": BH}
     state, events = decide(prev, obs)
@@ -584,6 +769,13 @@ def main():
         lines.append(f"即時估計（我們的 Binance 現貨 ±10%，小時末，已依 {tw(U)[-5:]} 公布值校正 {ob:+.2f}）：BTC LIQ 估 {e_txt}（誤差約 ±{fb[2]:.1f}，門檻 3）；{flag_txt}"
                      + (f"；買單 {bk[1] / 1e6:.0f}M／賣單 {bk[2] / 1e6:.0f}M（{bk[1] / bk[2]:.2f} 倍）" if bk and all(bk) else "")
                      + (f"；全市場掛單估 {t_now:,.0f} BTC（門檻 3,000；旗標 {({1: 'Buy', -1: 'Sell'}.get(tot, 'Hold'))}）" if t_now is not None else ""))
+    try:
+        d_line, d_why, d_brief = dif_texts(state, dq, hb, e_now, DH)
+    except Exception as exc:  # noqa: BLE001  (a fault in the lines added 2026-12-25 must not take the hourly report down)
+        print(f"dif_texts failed: {type(exc).__name__}: {exc}", file=sys.stderr)
+        d_line, d_why, d_brief = f"掛單差：這一小時的文字產生失敗（{type(exc).__name__}），報告其餘部分不受影響。", [], ""
+    if d_line:
+        lines.append(d_line)
     rd = reading(rows, hb, e_now, e.get(hb - 3))
     if rd:
         lines.append(rd)
@@ -635,6 +827,7 @@ def main():
             why.append("這組「大盤買單厚、BTC 自己不夠厚」歷史上之後 3 天 +0.4%、一週 −1.1%，61% 一週內再跌 5% 以上。")
             if e_now is not None:
                 why.append(f"估計連續 {CONFIRM_H} 小時 ≥ {ON_BTC:g} 才算亮起；下一張公布 {tw(next_U)}。")
+    why.extend(d_why)  # the sell side of the BTC book, while an episode lasts
     if green_est and not overall_bad:
         strong = []
         if tot == 1:
@@ -707,6 +900,7 @@ def main():
     head = "【狀態改變】" + "；".join(events) if events else ("【初始化】" if not prev else "【無變化】")
     brief = (f"判斷「{tier}」；綠色箭頭 公布{'亮' if green else '熄'}／估{'亮' if green_est else '熄'}；估 BTC LIQ {e_now:+.2f}" if e_now is not None else f"判斷「{tier}」") \
         + (f"、全市場掛單 {t_now:,.0f} BTC" if t_now is not None else "") \
+        + d_brief \
         + f"；公布（{tw(U)}）Overall {v['overall_liq']:.2f} {overall_pub}、BTC LIQ {v['btc_liq']:.2f} {st['btc_liq']}" \
         + (f"；ETF 30D {ev['v']:+.1f}K（{ {'in': '淨流入', 'out': '淨流出', 'red': '紅區'}[ev['zone']]}）" if ev else "") \
         + f"；BTC {px:,.0f}"

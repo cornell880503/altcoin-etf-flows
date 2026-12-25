@@ -51,6 +51,7 @@ Already covered (do not redo; extend if they add a rule):
 | Overall / BTC / ETH LIQ, Accumulated BTC LIQ, Overall Liquidity | `research/liq_watch.py`, `scripts/ck_liq.py`, `research/ck_pulse_backtest.py` | watched hourly; green arrow, levels inside ETF red |
 | BTC ETF 30D Net Flow | `scripts/btc_etf30.py`, `research/etf_flow_backtest.py` | watched; zones, into-red cycles, flip |
 | Bitfinex BTCUSD LONGS, Bitfinex Premium | `scripts/bfx_whale.py`, `research/bfx_whale_backtest.py` | watched; a bounce signal at best, longs rise early |
+| BTC 10% Orderbook DIF (bids - asks within 10 %, BTC; red below -1,000) and Ultron Signal's recap of 2026-12-25 | `research/liq_watch.py` (`dif_decide`), `research/dif_sell_backtest.py`, `research/ck_x/2026-12-25-orderbook-dif-sell.md` | watched: a line every hour and a sell-side episode (-1,000 BTC two hours running, then their BTC LIQ at -1 and -2, then the end); only while the ETF 30D flow is negative; the level in BTC depends on the book's depth; Ultron's own rules are not public |
 | The table's other rows (LSUR Z, ALT Resilient Index, USDC/USDT premium, Binance USDT rate, funding APY, Pulse Index) | `research/ck_pulse_backtest.py`, tests of 2026-11-20 in `research/etf_flow_backtest.py`'s commit | no edge alone; Pulse <= 5 and ARI >= 2 do not mark lows |
 | Karma Index (closed composite, buy < 20, sell > 80) | `research/karma_index_digitize.py`, `research/karma_index_backtest.py`, `research/ck_x/2026-11-26-karma-index.md` | cannot be computed; read off their chart; a months-long state, not a trigger; roughly their Pulse Index held low for weeks; not in the watch |
 | Their other site indicators (funding, basis, CFTC, stablecoins, MSTR, DVOL, lending rates, CVD, ETH/BTC whale) | `scripts/ck_indicators.py`, `scripts/fetch_ck.py`, `data/ck/raw/*.json` | on the dashboard, not in the watch |
@@ -96,7 +97,10 @@ was skipped.
 
 As the earlier ones were done: a module in `scripts/`, a backtest JSON that `fetch.yml` refreshes daily, a line in
 the report and, if warranted, one event in `research/liq_watch.py` with a once-per-episode rule; exercise
-`decide()` with crafted inputs; commit; confirm the next hourly `research/liq_watch_latest.txt` on `main` shows it.
+`decide()` with crafted inputs (`research/liq_watch_cases.py` holds the sell side's) and replay the whole report over
+the past weeks (`research/liq_watch_replay.py`: no faults, and the first lines that were really committed must come
+out the same except for the new notices); commit; confirm the next hourly `research/liq_watch_latest.txt` on `main`
+shows it.
 Mark the post `added` (or `context`, `declined`) in `seen.json`.
 
 ## Rules that always apply
