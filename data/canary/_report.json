@@ -1,8 +1,8 @@
 {
- "run_at": "2026-12-25T10:36:01Z",
+ "run_at": "2026-12-25T12:03:08Z",
  "funds": {
   "XRPC": {
-   "bytes": 1742627,
+   "bytes": 1748906,
    "tables": [
     {
      "n_rows": 4,
@@ -76,7 +76,7 @@
      ]
     },
     {
-     "n_rows": 1470,
+     "n_rows": 1477,
      "head": [
       [
        "Fund Name",
@@ -151,13 +151,13 @@
     }
    ],
    "from": "table",
-   "parsed": 280,
-   "stored": 280,
+   "parsed": 281,
+   "stored": 281,
    "first": "2025-11-12",
-   "last": "2026-12-23"
+   "last": "2026-12-24"
   },
   "LTCC": {
-   "bytes": 1741452,
+   "bytes": 1747718,
    "tables": [
     {
      "n_rows": 4,
@@ -231,7 +231,7 @@
      ]
     },
     {
-     "n_rows": 1470,
+     "n_rows": 1477,
      "head": [
       [
        "Fund Name",
@@ -306,13 +306,13 @@
     }
    ],
    "from": "table",
-   "parsed": 292,
-   "stored": 292,
+   "parsed": 293,
+   "stored": 293,
    "first": "2025-10-27",
-   "last": "2026-12-23"
+   "last": "2026-12-24"
   },
   "HBR": {
-   "bytes": 1744106,
+   "bytes": 1750385,
    "tables": [
     {
      "n_rows": 4,
@@ -386,7 +386,7 @@
      ]
     },
     {
-     "n_rows": 1470,
+     "n_rows": 1477,
      "head": [
       [
        "Fund Name",
@@ -461,13 +461,13 @@
     }
    ],
    "from": "table",
-   "parsed": 292,
-   "stored": 292,
+   "parsed": 293,
+   "stored": 293,
    "first": "2025-10-27",
-   "last": "2026-12-23"
+   "last": "2026-12-24"
   },
   "SOLC": {
-   "bytes": 1760680,
+   "bytes": 1766953,
    "tables": [
     {
      "n_rows": 4,
@@ -541,7 +541,7 @@
      ]
     },
     {
-     "n_rows": 1470,
+     "n_rows": 1477,
      "head": [
       [
        "Fund Name",
@@ -616,13 +616,13 @@
     }
    ],
    "from": "table",
-   "parsed": 277,
-   "stored": 277,
+   "parsed": 278,
+   "stored": 278,
    "first": "2025-11-17",
-   "last": "2026-12-23"
+   "last": "2026-12-24"
   },
   "SUIS": {
-   "bytes": 1757113,
+   "bytes": 1763393,
    "tables": [
     {
      "n_rows": 4,
@@ -694,7 +694,7 @@
      ]
     },
     {
-     "n_rows": 1470,
+     "n_rows": 1477,
      "head": [
       [
        "Fund Name",
@@ -769,13 +769,13 @@
     }
    ],
    "from": "table",
-   "parsed": 216,
-   "stored": 216,
+   "parsed": 217,
+   "stored": 217,
    "first": "2026-02-17",
-   "last": "2026-12-23"
+   "last": "2026-12-24"
   },
   "TRXS": {
-   "bytes": 1754386,
+   "bytes": 1760658,
    "tables": [
     {
      "n_rows": 4,
@@ -847,7 +847,7 @@
      ]
     },
     {
-     "n_rows": 1470,
+     "n_rows": 1477,
      "head": [
       [
        "Fund Name",
@@ -922,10 +922,10 @@
     }
    ],
    "from": "table",
-   "parsed": 76,
-   "stored": 76,
+   "parsed": 77,
+   "stored": 77,
    "first": "2026-09-08",
-   "last": "2026-12-23"
+   "last": "2026-12-24"
   }
  }
 }
