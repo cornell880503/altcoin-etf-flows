@@ -112,4 +112,10 @@ Mark the post `added` (or `context`, `declined`) in `seen.json`.
 - Git: the repo's identity (`Claude <noreply@anthropic.com>`), never Kevin's e-mail; no force-push; end commit
   messages with the attribution lines the session gives. `[skip actions]` only on commits that must not start a workflow.
 - Pushing `scripts/binance_spot_ws.py` restarts the collector (a hand-over); pushing `scripts/**` starts `fetch.yml`.
+- The backtest files the watch quotes (`research/*_backtest.json`) are recalculated by the `fetch.yml` run that starts in
+  the 14:00 UTC hour: in practice the hourly kick of 14:01 (`scripts/live_loop.py`; GitHub's own 14:47 cron seldom
+  fires). A push that starts `fetch.yml` (`scripts/**`, `site/**`, a workflow) between 13:31 and 14:01 UTC makes that
+  kick skip (a run in the last 30 minutes counts as recent), and that day's recalculation with it (2026-12-25, the
+  push that added the sell-side notices). It comes back the next day; the step can be tried by hand in a clean
+  checkout on Python 3.12 with numpy alone.
 - Close the browser tabs you open. Do not post, like, follow or message anything on X.
