@@ -12,7 +12,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1798405320"
+    "X-RateLimit-Reset": "1798408920"
    },
    "unknown_tickers": [
     "OBTC"
@@ -37,7 +37,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1798405320"
+    "X-RateLimit-Reset": "1798408920"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -59,8 +59,8 @@
    "partial": [],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "55",
-    "X-RateLimit-Reset": "1798405320"
+    "X-RateLimit-Remaining": "57",
+    "X-RateLimit-Reset": "1798408980"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -84,8 +84,8 @@
    ],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "57",
-    "X-RateLimit-Reset": "1798405320"
+    "X-RateLimit-Remaining": "59",
+    "X-RateLimit-Reset": "1798408980"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -107,8 +107,8 @@
    "partial": [],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "56",
-    "X-RateLimit-Reset": "1798405320"
+    "X-RateLimit-Remaining": "58",
+    "X-RateLimit-Reset": "1798408980"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -123,5 +123,5 @@
    "window_days": 30
   }
  },
- "run_at": "2026-12-27T21:01:48Z"
+ "run_at": "2026-12-27T22:01:57Z"
 }
