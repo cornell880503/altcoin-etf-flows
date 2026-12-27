@@ -6,14 +6,14 @@
    "last": "2026-12-27",
    "ok": true,
    "rows": 60,
-   "secs": 0.7
+   "secs": 0.0
   },
   "basis": {
    "first": "2020-08-01",
    "last": "2026-12-26",
    "ok": true,
    "rows": 2324,
-   "secs": 5.0
+   "secs": 4.9
   },
   "bitfinex": {
    "complete": {
@@ -46,17 +46,18 @@
    "secs": 0.6
   },
   "deribit": {
-   "error": "HTTPError: HTTP Error 400: Bad Request",
-   "ok": false,
-   "secs": 0.2,
-   "trace": "^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 400: Bad Request\n"
+   "first": "2026-10-29",
+   "last": "2026-12-27",
+   "ok": true,
+   "rows": 60,
+   "secs": 0.8
   },
   "fred": {
    "first": "2019-01-02",
    "last": "2026-12-24",
    "ok": true,
    "rows": 1999,
-   "secs": 3.6
+   "secs": 3.2
   },
   "funding": {
    "binance_est": {
@@ -69,21 +70,21 @@
    "last": "2026-12-26",
    "ok": true,
    "rows": 2552,
-   "secs": 2.6
+   "secs": 2.7
   },
   "mstr": {
    "first": "1998-07-01",
    "last": "2026-12-27",
    "ok": true,
    "rows": 401,
-   "secs": 0.3
+   "secs": 0.2
   },
   "okx_lending": {
    "first": "2024-07-18",
    "last": "2026-12-26",
    "ok": true,
    "rows": 892,
-   "secs": 0.2
+   "secs": 0.3
   },
   "stablecoins": {
    "first": "2017-11-29",
@@ -97,8 +98,8 @@
    "last": "2026-12-26",
    "ok": true,
    "rows": 2767,
-   "secs": 1.0
+   "secs": 0.9
   }
  },
- "run_at": "2026-12-27T15:02:21Z"
+ "run_at": "2026-12-27T15:26:20Z"
 }
