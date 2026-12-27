@@ -6,14 +6,14 @@
    "last": "2026-12-27",
    "ok": true,
    "rows": 60,
-   "secs": 0.7
+   "secs": 0.0
   },
   "basis": {
    "first": "2020-08-01",
    "last": "2026-12-26",
    "ok": true,
    "rows": 2324,
-   "secs": 4.9
+   "secs": 5.0
   },
   "bitfinex": {
    "complete": {
@@ -28,7 +28,7 @@
    "last": "2026-12-27",
    "ok": true,
    "rows": 2187,
-   "secs": 24.5,
+   "secs": 24.4,
    "stats_pages": 4
   },
   "cftc": {
@@ -36,7 +36,7 @@
    "last": "2026-12-21",
    "ok": true,
    "rows": 456,
-   "secs": 0.4
+   "secs": 0.5
   },
   "coinbase": {
    "first": 1609459200,
@@ -46,18 +46,17 @@
    "secs": 0.6
   },
   "deribit": {
-   "first": "2026-10-29",
-   "last": "2026-12-27",
-   "ok": true,
-   "rows": 60,
-   "secs": 0.8
+   "error": "HTTPError: HTTP Error 400: Bad Request",
+   "ok": false,
+   "secs": 0.2,
+   "trace": "^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 400: Bad Request\n"
   },
   "fred": {
    "first": "2019-01-02",
    "last": "2026-12-24",
    "ok": true,
    "rows": 1999,
-   "secs": 4.3
+   "secs": 3.9
   },
   "funding": {
    "binance_est": {
@@ -77,7 +76,7 @@
    "last": "2026-12-27",
    "ok": true,
    "rows": 401,
-   "secs": 0.3
+   "secs": 0.2
   },
   "okx_lending": {
    "first": "2024-07-18",
@@ -91,7 +90,7 @@
    "last": "2026-12-27",
    "ok": true,
    "rows": 3316,
-   "secs": 3.5
+   "secs": 3.3
   },
   "usdc_usdt": {
    "first": "2018-12-15",
@@ -101,5 +100,5 @@
    "secs": 0.7
   }
  },
- "run_at": "2026-12-27T18:02:05Z"
+ "run_at": "2026-12-27T18:54:25Z"
 }
