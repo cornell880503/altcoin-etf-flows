@@ -1,36 +1,20 @@
 {
  "assets": {
   "BTC": {
-   "body_head": "Internal Server Error",
-   "reason": "Internal Server Error",
-   "status": 500
+   "skipped": "per-fund window from the API this run (data/flows_api/_funds_report.json)"
   },
   "ETH": {
-   "body_head": "Internal Server Error",
-   "reason": "Internal Server Error",
-   "status": 500
+   "skipped": "per-fund window from the API this run (data/flows_api/_funds_report.json)"
   },
   "HYPE": {
-   "body_head": "Internal Server Error",
-   "reason": "Internal Server Error",
-   "status": 500
+   "skipped": "per-fund window from the API this run (data/flows_api/_funds_report.json)"
   },
   "SOL": {
-   "body_head": "Internal Server Error",
-   "reason": "Internal Server Error",
-   "status": 500
+   "skipped": "per-fund window from the API this run (data/flows_api/_funds_report.json)"
   },
   "XRP": {
-   "body_head": "Internal Server Error",
-   "reason": "Internal Server Error",
-   "status": 500
+   "skipped": "per-fund window from the API this run (data/flows_api/_funds_report.json)"
   }
  },
- "failures": [
-  "BTC: HTTP 500",
-  "ETH: HTTP 500",
-  "SOL: HTTP 500",
-  "XRP: HTTP 500",
-  "HYPE: HTTP 500"
- ]
+ "failures": []
 }
