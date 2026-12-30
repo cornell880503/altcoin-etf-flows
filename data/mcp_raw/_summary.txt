@@ -7,13 +7,13 @@
       "symbol": "BTC",
       "asset": "bitcoin",
       "date": "2026-12-29",
-      "netFlowUsdM": 1.4
+      "netFlowUsdM": -12.7
     },
     {
       "symbol": "ETH",
       "asset": "ethereum",
       "date": "2026-12-29",
-      "netFlowUsdM": 4.9
+      "netFlowUsdM": -20
     },
     {
       "symbol": "SOL",
@@ -37,8 +37,7 @@
       "symbol": "DOGE",
       "asset": "doge",
       "date": "2026-12-29",
-      "lastReportedDate": "2026-12-28",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0
     },
     {
       "symbol": "LINK",
@@ -56,29 +55,25 @@
       "symbol": "HBAR",
       "asset": "hbar",
       "date": "2026-12-29",
-      "lastReportedDate": "2026-12-28",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0
     },
     {
       "symbol": "LTC",
       "asset": "ltc",
       "date": "2026-12-29",
-      "lastReportedDate": "2026-12-28",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0
     },
     {
       "symbol": "BNB",
       "asset": "bnb",
       "date": "2026-12-29",
-      "lastReportedDate": "2026-12-28",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0
     },
     {
       "symbol": "DOT",
       "asset": "dot",
       "date": "2026-12-29",
-      "lastReportedDate": "2026-12-28",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0
     },
     {
       "symbol": "SUI",
@@ -97,15 +92,13 @@
       "symbol": "TRX",
       "asset": "trx",
       "date": "2026-12-29",
-      "lastReportedDate": "2026-12-28",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0
     },
     {
       "symbol": "ZEC",
       "asset": "zec",
       "date": "2026-12-29",
-      "lastReportedDate": "2026-12-28",
-      "netFlowUsdM": null
+      "netFlowUsdM": 17.9
     },
     {
       "symbol": "INJ",
@@ -115,6 +108,6 @@
       "netFlowUsdM": null
     }
   ],
-  "totalUsdM": 6.3,
-  "updatedAt": "2026-12-30T05:02:03.070Z"
+  "totalUsdM": -14.8,
+  "updatedAt": "2026-12-30T06:02:02.143Z"
 }

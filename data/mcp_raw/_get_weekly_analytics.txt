@@ -5,20 +5,20 @@
     {
       "symbol": "BTC",
       "asset": "bitcoin",
-      "netFlowUsdM": 431,
+      "netFlowUsdM": 416.9,
       "tradingDays": 4,
-      "avgDailyUsdM": 107.7,
-      "positiveDays": 3,
-      "negativeDays": 0
+      "avgDailyUsdM": 104.2,
+      "positiveDays": 2,
+      "negativeDays": 1
     },
     {
       "symbol": "ETH",
       "asset": "ethereum",
-      "netFlowUsdM": 31.6,
+      "netFlowUsdM": 6.7,
       "tradingDays": 4,
-      "avgDailyUsdM": 7.9,
-      "positiveDays": 2,
-      "negativeDays": 1
+      "avgDailyUsdM": 1.7,
+      "positiveDays": 1,
+      "negativeDays": 2
     },
     {
       "symbol": "SOL",
@@ -51,7 +51,7 @@
       "symbol": "DOGE",
       "asset": "doge",
       "netFlowUsdM": 0,
-      "tradingDays": 2,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -78,7 +78,7 @@
       "symbol": "HBAR",
       "asset": "hbar",
       "netFlowUsdM": 0,
-      "tradingDays": 2,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -87,7 +87,7 @@
       "symbol": "LTC",
       "asset": "ltc",
       "netFlowUsdM": 0,
-      "tradingDays": 2,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -96,7 +96,7 @@
       "symbol": "BNB",
       "asset": "bnb",
       "netFlowUsdM": 0,
-      "tradingDays": 2,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -105,7 +105,7 @@
       "symbol": "DOT",
       "asset": "dot",
       "netFlowUsdM": 0,
-      "tradingDays": 2,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -132,7 +132,7 @@
       "symbol": "TRX",
       "asset": "trx",
       "netFlowUsdM": 0,
-      "tradingDays": 2,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -140,10 +140,10 @@
     {
       "symbol": "ZEC",
       "asset": "zec",
-      "netFlowUsdM": 8,
-      "tradingDays": 2,
-      "avgDailyUsdM": 4,
-      "positiveDays": 1,
+      "netFlowUsdM": 25.9,
+      "tradingDays": 3,
+      "avgDailyUsdM": 8.6,
+      "positiveDays": 2,
       "negativeDays": 0
     },
     {
