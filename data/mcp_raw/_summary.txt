@@ -7,13 +7,13 @@
       "symbol": "BTC",
       "asset": "bitcoin",
       "date": "2026-12-30",
-      "netFlowUsdM": 58.9
+      "netFlowUsdM": 61.9
     },
     {
       "symbol": "ETH",
       "asset": "ethereum",
       "date": "2026-12-30",
-      "netFlowUsdM": 4.5
+      "netFlowUsdM": 7.3
     },
     {
       "symbol": "SOL",
@@ -25,27 +25,25 @@
       "symbol": "XRP",
       "asset": "xrp",
       "date": "2026-12-30",
-      "netFlowUsdM": 3.5
+      "netFlowUsdM": 4.1
     },
     {
       "symbol": "HYP",
       "asset": "hyp",
       "date": "2026-12-30",
-      "netFlowUsdM": 0
+      "netFlowUsdM": 1.4
     },
     {
       "symbol": "DOGE",
       "asset": "doge",
       "date": "2026-12-30",
-      "lastReportedDate": "2026-12-29",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0
     },
     {
       "symbol": "LINK",
       "asset": "link",
       "date": "2026-12-30",
-      "lastReportedDate": "2026-12-29",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0
     },
     {
       "symbol": "AVAX",
@@ -78,15 +76,13 @@
       "symbol": "DOT",
       "asset": "dot",
       "date": "2026-12-30",
-      "lastReportedDate": "2026-12-29",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0
     },
     {
       "symbol": "SUI",
       "asset": "sui",
       "date": "2026-12-30",
-      "lastReportedDate": "2026-12-29",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0
     },
     {
       "symbol": "NEAR",
@@ -116,6 +112,6 @@
       "netFlowUsdM": null
     }
   ],
-  "totalUsdM": 72.6,
-  "updatedAt": "2026-12-31T03:02:10.328Z"
+  "totalUsdM": 80.3,
+  "updatedAt": "2026-12-31T04:02:29.754Z"
 }
