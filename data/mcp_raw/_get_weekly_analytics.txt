@@ -32,9 +32,9 @@
     {
       "symbol": "XRP",
       "asset": "xrp",
-      "netFlowUsdM": 4.2,
+      "netFlowUsdM": 4.1,
       "tradingDays": 4,
-      "avgDailyUsdM": 1.1,
+      "avgDailyUsdM": 1,
       "positiveDays": 2,
       "negativeDays": 0
     },
@@ -78,7 +78,7 @@
       "symbol": "HBAR",
       "asset": "hbar",
       "netFlowUsdM": 0,
-      "tradingDays": 2,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -87,7 +87,7 @@
       "symbol": "LTC",
       "asset": "ltc",
       "netFlowUsdM": 0.2,
-      "tradingDays": 2,
+      "tradingDays": 3,
       "avgDailyUsdM": 0.1,
       "positiveDays": 1,
       "negativeDays": 0
@@ -132,7 +132,7 @@
       "symbol": "TRX",
       "asset": "trx",
       "netFlowUsdM": 0,
-      "tradingDays": 2,
+      "tradingDays": 3,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -149,10 +149,10 @@
     {
       "symbol": "INJ",
       "asset": "inj",
-      "netFlowUsdM": 0,
-      "tradingDays": 2,
-      "avgDailyUsdM": 0,
-      "positiveDays": 0,
+      "netFlowUsdM": 0.2,
+      "tradingDays": 3,
+      "avgDailyUsdM": 0.1,
+      "positiveDays": 1,
       "negativeDays": 0
     }
   ]

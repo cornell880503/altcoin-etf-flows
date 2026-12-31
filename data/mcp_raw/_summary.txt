@@ -25,7 +25,7 @@
       "symbol": "XRP",
       "asset": "xrp",
       "date": "2026-12-30",
-      "netFlowUsdM": 4.1
+      "netFlowUsdM": 3.9
     },
     {
       "symbol": "HYP",
@@ -55,15 +55,13 @@
       "symbol": "HBAR",
       "asset": "hbar",
       "date": "2026-12-30",
-      "lastReportedDate": "2026-12-29",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0
     },
     {
       "symbol": "LTC",
       "asset": "ltc",
       "date": "2026-12-30",
-      "lastReportedDate": "2026-12-29",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0
     },
     {
       "symbol": "BNB",
@@ -93,8 +91,7 @@
       "symbol": "TRX",
       "asset": "trx",
       "date": "2026-12-30",
-      "lastReportedDate": "2026-12-29",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0
     },
     {
       "symbol": "ZEC",
@@ -106,10 +103,9 @@
       "symbol": "INJ",
       "asset": "inj",
       "date": "2026-12-30",
-      "lastReportedDate": "2026-12-29",
-      "netFlowUsdM": null
+      "netFlowUsdM": 0.2
     }
   ],
   "totalUsdM": 114.5,
-  "updatedAt": "2026-12-31T11:02:07.850Z"
+  "updatedAt": "2026-12-31T12:02:02.425Z"
 }
