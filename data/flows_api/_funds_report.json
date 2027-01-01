@@ -1,7 +1,7 @@
 {
  "assets": {
   "BTC": {
-   "changed": false,
+   "changed": true,
    "days": 21,
    "gap": false,
    "ok": true,
@@ -12,15 +12,22 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "59",
-    "X-RateLimit-Reset": "1798804920"
+    "X-RateLimit-Reset": "1798808520"
    },
    "unknown_tickers": [
     "OBTC"
    ],
    "vs_stored": {
     "compared": 271,
-    "differ": 0,
-    "examples": []
+    "differ": 1,
+    "examples": [
+     [
+      "2026-12-31",
+      "blackrock",
+      0.0,
+      -6.7
+     ]
+    ]
    },
    "window": [
     "2026-12-02",
@@ -37,7 +44,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "58",
-    "X-RateLimit-Reset": "1798804920"
+    "X-RateLimit-Reset": "1798808520"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -59,8 +66,8 @@
    "partial": [],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "55",
-    "X-RateLimit-Reset": "1798804920"
+    "X-RateLimit-Remaining": "58",
+    "X-RateLimit-Reset": "1798808580"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -75,7 +82,7 @@
    "window_days": 30
   },
   "SOL": {
-   "changed": true,
+   "changed": false,
    "days": 21,
    "gap": false,
    "ok": true,
@@ -85,7 +92,7 @@
    "rate_limit": {
     "X-RateLimit-Limit": "60",
     "X-RateLimit-Remaining": "57",
-    "X-RateLimit-Reset": "1798804920"
+    "X-RateLimit-Reset": "1798808520"
    },
    "unknown_tickers": [],
    "vs_stored": {
@@ -100,28 +107,21 @@
    "window_days": 30
   },
   "XRP": {
-   "changed": true,
+   "changed": false,
    "days": 21,
    "gap": false,
    "ok": true,
    "partial": [],
    "rate_limit": {
     "X-RateLimit-Limit": "60",
-    "X-RateLimit-Remaining": "56",
-    "X-RateLimit-Reset": "1798804920"
+    "X-RateLimit-Remaining": "59",
+    "X-RateLimit-Reset": "1798808580"
    },
    "unknown_tickers": [],
    "vs_stored": {
     "compared": 105,
-    "differ": 1,
-    "examples": [
-     [
-      "2026-12-31",
-      "canary",
-      0.0,
-      0.1
-     ]
-    ]
+    "differ": 0,
+    "examples": []
    },
    "window": [
     "2026-12-02",
@@ -130,5 +130,5 @@
    "window_days": 30
   }
  },
- "run_at": "2027-01-01T12:01:34Z"
+ "run_at": "2027-01-01T13:01:55Z"
 }
