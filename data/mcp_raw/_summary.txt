@@ -1,5 +1,5 @@
 {
-  "today": "2026-12-31",
+  "today": "2027-01-01",
   "referenceDate": "2026-12-30",
   "referenceIsToday": false,
   "assets": [
@@ -79,7 +79,7 @@
       "symbol": "SUI",
       "asset": "sui",
       "date": "2026-12-30",
-      "netFlowUsdM": 0
+      "netFlowUsdM": 0.2
     },
     {
       "symbol": "NEAR",
@@ -107,5 +107,5 @@
     }
   ],
   "totalUsdM": 114.5,
-  "updatedAt": "2026-12-31T23:37:31.836Z"
+  "updatedAt": "2027-01-01T01:02:04.733Z"
 }

@@ -1,6 +1,6 @@
 {
-  "from": "2026-12-25",
-  "to": "2026-12-31",
+  "from": "2026-12-26",
+  "to": "2027-01-01",
   "assets": [
     {
       "symbol": "BTC",
@@ -16,7 +16,7 @@
       "asset": "ethereum",
       "netFlowUsdM": -7.8,
       "tradingDays": 4,
-      "avgDailyUsdM": -1.9,
+      "avgDailyUsdM": -2,
       "positiveDays": 1,
       "negativeDays": 2
     },
@@ -43,7 +43,7 @@
       "asset": "hyp",
       "netFlowUsdM": 1.4,
       "tradingDays": 4,
-      "avgDailyUsdM": 0.4,
+      "avgDailyUsdM": 0.3,
       "positiveDays": 1,
       "negativeDays": 0
     },
@@ -113,10 +113,10 @@
     {
       "symbol": "SUI",
       "asset": "sui",
-      "netFlowUsdM": 0,
+      "netFlowUsdM": 0.2,
       "tradingDays": 3,
-      "avgDailyUsdM": 0,
-      "positiveDays": 0,
+      "avgDailyUsdM": 0.1,
+      "positiveDays": 1,
       "negativeDays": 0
     },
     {
