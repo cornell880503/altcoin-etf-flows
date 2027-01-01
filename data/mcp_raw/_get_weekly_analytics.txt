@@ -32,9 +32,9 @@
     {
       "symbol": "XRP",
       "asset": "xrp",
-      "netFlowUsdM": 2.4,
+      "netFlowUsdM": 1.9,
       "tradingDays": 4,
-      "avgDailyUsdM": 0.6,
+      "avgDailyUsdM": 0.5,
       "positiveDays": 2,
       "negativeDays": 1
     },
@@ -51,7 +51,7 @@
       "symbol": "DOGE",
       "asset": "doge",
       "netFlowUsdM": 0.1,
-      "tradingDays": 3,
+      "tradingDays": 4,
       "avgDailyUsdM": 0,
       "positiveDays": 1,
       "negativeDays": 0
@@ -59,11 +59,11 @@
     {
       "symbol": "LINK",
       "asset": "link",
-      "netFlowUsdM": 0.3,
+      "netFlowUsdM": -0.4,
       "tradingDays": 4,
-      "avgDailyUsdM": 0.1,
+      "avgDailyUsdM": -0.1,
       "positiveDays": 1,
-      "negativeDays": 0
+      "negativeDays": 1
     },
     {
       "symbol": "AVAX",
@@ -105,7 +105,7 @@
       "symbol": "DOT",
       "asset": "dot",
       "netFlowUsdM": 0,
-      "tradingDays": 3,
+      "tradingDays": 4,
       "avgDailyUsdM": 0,
       "positiveDays": 0,
       "negativeDays": 0
@@ -140,11 +140,11 @@
     {
       "symbol": "ZEC",
       "asset": "zec",
-      "netFlowUsdM": 53.6,
-      "tradingDays": 3,
-      "avgDailyUsdM": 17.9,
+      "netFlowUsdM": 53,
+      "tradingDays": 4,
+      "avgDailyUsdM": 13.3,
       "positiveDays": 3,
-      "negativeDays": 0
+      "negativeDays": 1
     },
     {
       "symbol": "INJ",
