@@ -6,20 +6,20 @@
    "last": "2027-01-01",
    "ok": true,
    "rows": 65,
-   "secs": 0.1
+   "secs": 0.2
   },
   "basis": {
    "first": "2020-08-01",
    "last": "2026-12-30",
    "ok": true,
    "rows": 2329,
-   "secs": 5.4
+   "secs": 6.3
   },
   "bitfinex": {
    "complete": {
     "btcusd_long": "2027-01-01",
     "ethbtc_long": "2027-01-01",
-    "fusd_rate": "2026-12-31",
+    "fusd_rate": "2027-01-01",
     "fusd_used": "2027-01-01",
     "fust_rate": "2027-01-01",
     "fust_used": "2027-01-01"
@@ -28,36 +28,35 @@
    "last": "2027-01-01",
    "ok": true,
    "rows": 2192,
-   "secs": 24.3,
+   "secs": 24.4,
    "stats_pages": 4
   },
   "cftc": {
-   "first": "2018-04-10",
-   "last": "2026-12-28",
-   "ok": true,
-   "rows": 457,
-   "secs": 4.9
+   "error": "HTTPError: HTTP Error 500: Server Error",
+   "ok": false,
+   "secs": 19.1,
+   "trace": "^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 500: Server Error\n"
   },
   "coinbase": {
    "first": 1609459200,
-   "last": 1798776000,
+   "last": 1798779600,
    "ok": true,
-   "rows": 52576,
-   "secs": 0.6
+   "rows": 52577,
+   "secs": 0.7
   },
   "deribit": {
    "first": "2026-10-29",
    "last": "2027-01-01",
    "ok": true,
    "rows": 65,
-   "secs": 0.8
+   "secs": 1.0
   },
   "fred": {
    "first": "2019-01-02",
    "last": "2026-12-31",
    "ok": true,
    "rows": 2003,
-   "secs": 3.1
+   "secs": 3.9
   },
   "funding": {
    "binance_est": {
@@ -70,14 +69,14 @@
    "last": "2026-12-31",
    "ok": true,
    "rows": 2557,
-   "secs": 3.6
+   "secs": 4.4
   },
   "mstr": {
    "first": "1998-07-01",
    "last": "2027-01-01",
    "ok": true,
    "rows": 406,
-   "secs": 0.2
+   "secs": 0.5
   },
   "okx_lending": {
    "first": "2024-07-18",
@@ -91,15 +90,15 @@
    "last": "2027-01-01",
    "ok": true,
    "rows": 3321,
-   "secs": 3.0
+   "secs": 4.1
   },
   "usdc_usdt": {
    "first": "2018-12-15",
    "last": "2026-12-31",
    "ok": true,
    "rows": 2772,
-   "secs": 1.3
+   "secs": 1.7
   }
  },
- "run_at": "2027-01-01T04:01:53Z"
+ "run_at": "2027-01-01T05:01:56Z"
 }
