@@ -3,31 +3,31 @@
  "parts": {
   "appstore": {
    "first": "2026-10-29",
-   "last": "2026-12-31",
+   "last": "2027-01-01",
    "ok": true,
-   "rows": 64,
-   "secs": 0.1
+   "rows": 65,
+   "secs": 0.2
   },
   "basis": {
    "first": "2020-08-01",
    "last": "2026-12-30",
    "ok": true,
    "rows": 2329,
-   "secs": 5.5
+   "secs": 5.6
   },
   "bitfinex": {
    "complete": {
-    "btcusd_long": "2026-12-31",
-    "ethbtc_long": "2026-12-31",
+    "btcusd_long": "2027-01-01",
+    "ethbtc_long": "2027-01-01",
     "fusd_rate": "2026-12-31",
-    "fusd_used": "2026-12-31",
+    "fusd_used": "2027-01-01",
     "fust_rate": "2026-12-31",
-    "fust_used": "2026-12-31"
+    "fust_used": "2027-01-01"
    },
    "first": "2021-01-01",
-   "last": "2026-12-31",
+   "last": "2027-01-01",
    "ok": true,
-   "rows": 2191,
+   "rows": 2192,
    "secs": 24.5,
    "stats_pages": 4
   },
@@ -36,54 +36,53 @@
    "last": "2026-12-28",
    "ok": true,
    "rows": 457,
-   "secs": 1.0
+   "secs": 0.9
   },
   "coinbase": {
    "first": 1609459200,
-   "last": 1798758000,
+   "last": 1798761600,
    "ok": true,
-   "rows": 52571,
+   "rows": 52572,
    "secs": 0.6
   },
   "deribit": {
-   "first": "2026-10-29",
-   "last": "2026-12-31",
-   "ok": true,
-   "rows": 64,
-   "secs": 1.2
+   "error": "HTTPError: HTTP Error 400: Bad Request",
+   "ok": false,
+   "secs": 0.2,
+   "trace": "^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 400: Bad Request\n"
   },
   "fred": {
    "first": "2019-01-02",
    "last": "2026-12-31",
    "ok": true,
    "rows": 2003,
-   "secs": 5.0
+   "secs": 3.8
   },
   "funding": {
    "binance_est": {
-    "asked": 0,
+    "asked": 1,
     "mae_pct8h": 0.000228,
     "new_days": 0,
     "overlap_days": 73
    },
    "first": "2020-01-01",
-   "last": "2026-12-30",
+   "last": "2026-12-31",
    "ok": true,
-   "rows": 2556,
-   "secs": 3.3
+   "rows": 2557,
+   "secs": 3.9
   },
   "mstr": {
    "first": "1998-07-01",
-   "last": "2026-12-31",
+   "last": "2027-01-01",
    "ok": true,
-   "rows": 405,
-   "secs": 0.7
+   "rows": 406,
+   "secs": 0.3
   },
   "okx_lending": {
    "first": "2024-07-18",
-   "last": "2026-12-30",
+   "last": "2026-12-31",
    "ok": true,
-   "rows": 896,
+   "rows": 897,
    "secs": 0.3
   },
   "stablecoins": {
@@ -98,8 +97,8 @@
    "last": "2026-12-30",
    "ok": true,
    "rows": 2771,
-   "secs": 1.9
+   "secs": 1.3
   }
  },
- "run_at": "2026-12-31T23:01:54Z"
+ "run_at": "2027-01-01T00:02:08Z"
 }
