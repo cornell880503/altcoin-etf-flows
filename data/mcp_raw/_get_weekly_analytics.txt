@@ -14,7 +14,7 @@
     {
       "symbol": "ETH",
       "asset": "ethereum",
-      "netFlowUsdM": -22.9,
+      "netFlowUsdM": -22.8,
       "tradingDays": 4,
       "avgDailyUsdM": -5.7,
       "positiveDays": 1,
@@ -41,11 +41,11 @@
     {
       "symbol": "HYP",
       "asset": "hyp",
-      "netFlowUsdM": 1.4,
+      "netFlowUsdM": 0.1,
       "tradingDays": 4,
-      "avgDailyUsdM": 0.3,
+      "avgDailyUsdM": 0,
       "positiveDays": 1,
-      "negativeDays": 0
+      "negativeDays": 1
     },
     {
       "symbol": "DOGE",
