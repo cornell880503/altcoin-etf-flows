@@ -95,11 +95,11 @@
     {
       "symbol": "BNB",
       "asset": "bnb",
-      "netFlowUsdM": 0.2,
-      "tradingDays": 3,
-      "avgDailyUsdM": 0.1,
+      "netFlowUsdM": 0,
+      "tradingDays": 4,
+      "avgDailyUsdM": 0,
       "positiveDays": 1,
-      "negativeDays": 0
+      "negativeDays": 1
     },
     {
       "symbol": "DOT",
